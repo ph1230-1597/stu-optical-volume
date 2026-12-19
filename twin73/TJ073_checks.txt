@@ -1,0 +1,24 @@
+TJ073 | mm | head, 8 mm lens, open front, flush 42 mm mount | camera rays to scan stripe only
+Nominal rigid envelopes, no flexible loops, deflection, braking travel, optical tolerances or internal joints
+camera centre [-48.07128343   0.         357.01185836] angle deg 9.19358224861307 front [-42.    0.  319.5] laser [  0.    0.  319.5]
+X 561 samples, other axis parked
+all to fixed (7.326639024703439, 'Carriage', 'Limit switch')
+add-on to fixed (19.0, 'Head loom', 'Internal sector')
+all to axis ends (6.0, 'Carriage', 'Arc socket')
+add-on to laser (8.54117406559945, '8 mm lens', 'Clamp lug')
+camera rays (10.833333333333334, 'segment', 'Case cheek')
+fan (7.688935866773534, 'segment', 'Case end')
+max |u|,|v| full stripe +/-65 z0..120 (available 1224,1024) [643.31225414 106.65433131]
+corner ray-plane angle 7.546108752861562 11.391573599508128
+max flush, spacing, optical axis to plane residuals 1.1002248621335783e-15 7.105427357601002e-15 3.225560184808364e-14
+camera centre [  0.          47.24290626 399.13657708] angle deg 7.9304662996316 front [  0.   42.  361.5] laser [  0.    0.  361.5]
+Y 561 samples, other axis parked
+all to fixed (3.500005510648407, 'V roller', 'Shield lid')
+add-on to fixed (11.436057187010022, 'Head loom', 'Shield lid')
+all to axis ends (2.421881557878436, 'Carriage', 'Switch flag')
+add-on to laser (7.817279869534843, '8 mm lens', 'Clamp lug')
+camera rays (11.916666666666666, 'segment', 'Case cheek')
+fan (7.677761008801042, 'segment', 'Case end')
+max |u|,|v| full stripe +/-65 z0..120 (available 1224,1024) [546.88098067  78.29627083]
+corner ray-plane angle 6.663305705987884 9.598705244005904
+max flush, spacing, optical axis to plane residuals 1.1002248621335783e-15 7.105427357601002e-15 2.6846079753636344e-14

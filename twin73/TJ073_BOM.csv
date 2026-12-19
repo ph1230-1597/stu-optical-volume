@@ -1,0 +1,43 @@
+﻿编号,分类,名称,选型,数量,采购方式,采购或询价链接,验收,参考资料,参考单价元,价格依据
+D01,弧轨传动,雷赛两相步进电机,28CM010 · 28 × 28 × 41 · 单出轴 Ø5 × 20 · 1.8°,2,嘉立创商品,https://www.jlcfa.com/item/1213934426836.html,随动版暂沿用该电机占位。须连相机称重，复核动态转矩、制动、偏载和轴承强度。,https://www.leadshine.com/product-detail/stepper-motor/stepper/28CM010.html,,待询价
+D02,弧轨传动,雷赛脉冲驱动器,DM415S V2.0 · 每轴一台 · 24 V 供电 · 5 V 信号,2,原厂商品,https://www.leisaishop.com/Product/ProductInfo_id=13.html,也可从 D01 配套栏选。按电机有效值换算驱动峰值，核版本与拨码。,https://www.leadtronker.com/Documents/Manuals/CN/DM415SV2.0_UM_cn.pdf,169,雷赛商城页面参考
+D03,弧轨传动,带轮毂主动齿轮,CCLB-C2W-D-0.8-20-B6-P5-V6-H11 · 20° · M3 紧定,2,嘉立创选型,https://www.jlcfa.com/serial/1660113193337.html?codeModel=CCLB-C2W-D,拟选参数串，核 m0.8、20 齿、孔 5、齿宽 6、毂长 6。需与弧段配对试啮合。,https://static.jlcfa.com/Serial/C06/CCLB/387132186777124866.pdf,,待询价
+D04,弧轨传动,90° V 形滚轮,CGMD-C2W-Q-D20-A3-d3 · Ø20 × 10 · 623ZZ · 孔 3,8,嘉立创选型,https://www.jlcfa.com/serial/1599994022592.html?codeModel=CGMD-C2W-Q,每车 4 只。选槽钢用 Q，避开 60° 钢丝绳槽。须确认侧向力、游隙、槽底圆角和滚动精度。,https://static.jlcfa.com/Serial/C05/CGMC/335952402909933570.pdf,,待询价
+D05,弧轨传动,X 弧形导轨,R834 · 中心线弦长 384 · 90° 双 V 边 · 轨身 12 × 16,1,定制询价,https://www.jlcfa.com/offer/inquiry,核 V 面硬度、截面、圆心与轴向装配基准。环轨目录仅为备选，尚未匹配现成半径。,https://www.jlcfa.com/category/1457177899732370.html,,待询价
+D06,弧轨传动,Y 弧形导轨,R876 · 中心线弦长 384 · 90° 双 V 边 · 轨身 12 × 16,1,定制询价,https://www.jlcfa.com/offer/inquiry,核 V 面硬度、截面、圆心与轴向装配基准。环轨目录仅为备选，尚未匹配现成半径。,https://www.jlcfa.com/category/1457177899732370.html,,待询价
+D07,弧轨传动,X 固定内齿弧段,节圆 R842 · m0.8 · 20° · 宽 7 · 141 齿段 · 等效整圈 2105 齿,1,定制询价,https://www.jlcfa.com/offer/inquiry,与轨身共基准，可分体定位。需齿轮厂校核渐开线、侧隙、端齿余量及精度，勿照示意齿形加工。,https://www.jlcfa.com/catalog/C/C06,,待询价
+D08,弧轨传动,Y 固定内齿弧段,节圆 R884 · m0.8 · 20° · 宽 7 · 141 齿段 · 等效整圈 2210 齿,1,定制询价,https://www.jlcfa.com/offer/inquiry,与轨身共基准，可分体定位。需齿轮厂校核渐开线、侧隙、端齿余量及精度，勿照示意齿形加工。,https://www.jlcfa.com/catalog/C/C06,,待询价
+D09,弧轨传动,滑车板与电机桥架,车板 56 × 48 × 4 · 止口孔 Ø22.5 · 23 方孔距 · 含左右桥板和后横板,2,定制询价,https://www.jlc-cnc.com/cncOrder/,每车一套。补齐轮轴孔、腰孔微调、定位销及紧固图后报价。,,,待询价
+D10,弧轨传动,滚轮轴及偏心预紧套,上排定轴 4 套，下排偏心轴 4 套 · 轴承内径 3,8,定制询价,https://www.jlc-cnc.com/cncOrder/,Ø3 肩轴仅压轴承内圈。核悬伸挠度和偏心锁紧，必要时增外撑板。,,,待询价
+D11,弧轨传动,端座、机械挡块及缓冲,每端一套，含限位调节片和停靠感应片,4,定制询价,https://www.jlc-cnc.com/cncOrder/,停靠、限位、缓冲依次独立。越程和断电防滑须按实测停止距离核验。,,,待询价
+D12,弧轨传动,滑车紧固件包,两车合计 M2.5 电机螺钉 8，M3 齿轮紧定 2，轮轴锁紧件 8 及垫片,1,嘉立创选型,https://www.jlcfa.com/catalog/E/E02,核有效牙深、轴扁位、紧定螺钉是否随齿轮提供和防松。,,,待询价
+D13,弧轨传动,随动复合线束与应力释放,每轴一套电机线、激光线、相机触发线、千兆网线的固定夹和回弯导向,2,嘉立创询价,https://www.jlcfa.com/offer/inquiry,网线与电源线分开布置，实测弯曲半径和拖力，完整回环以示意曲线表示。,https://static.jlcfa.com/Serial/I21/458416809997971457.pdf,,待询价
+D14,弧轨传动,断电防滑和防撞组件,每车独立防滑保持，按额定载荷选配制动或机械锁止机构,2,嘉立创询价,https://www.jlcfa.com/offer/inquiry,电机无自锁保证。制动器安装、供电和停车距离需另行设计后复核。,,,待询价
+M01,机架,X 侧立柱,20 系列型材 · 模型高 351.14 mm · 与端座配作,2,嘉立创选型,https://www.jlcfa.com/serial/2021388190883.html?codeModel=TXCJ-H6,模型高度是装配基准。扣除底脚和连接件后确认下料。,,,待询价
+M02,机架,Y 侧立柱,20 系列型材 · 模型高 394.18 mm · 与端座配作,2,嘉立创选型,https://www.jlcfa.com/serial/2021388190883.html?codeModel=TXCJ-H6,同上，复核 Y 顶盖间隙。,,,待询价
+M03,机架,底框与四角连接,模型每边净长 396，20 × 18 包络 · 一套含四边与角座,1,定制询价,https://www.jlc-cnc.com/cncOrder/,可改用 2020，但要补偿增加的高度并重算顶盖间隙。,https://xc.jlcfa.com/profile-accessory-list?category=2&fittingsType=1,,待询价
+M04,机架,承载悬臂与激光夹座,16 × 16 × 149 mm 主梁，带侧架安装座与 Ø16 激光抱箍,2,定制询价,https://www.jlc-cnc.com/cncOrder/,随动头整体随动，复核夹持接口、挠度与线缆牵引。,,,待询价
+M05,机架,敞口测头共用安装座,X / Y 各一组。共用刚性支架、相机侧夹和激光夹座，中心距 42 mm。前端完全敞开，侧壳后退 5 mm。,2,定制询价,https://www.jlc-cnc.com/cncOrder/,两端中心共线，镜头前端中心与激光出光口齐平。光轴内倾 X 9.19°、Y 7.93°。按镜头入瞳、实际出光点、螺孔及刚度复核。,,,待询价
+M06,机架,控制安装底板,外置绝缘电控盒，含两台驱动器、开发板及安全支路安装,1,定制询价,https://www.jlc-bj.com/order/,独立于扫描台包络，核竞赛对外置电控的规定。,,,待询价
+E01,电控防护,立创·地阔星 STM32F103C8T6,LCKFB-DKX-STM32F103C8T6 · C22396880 · 无线功能不需要。板载 USB 供电与 PA9/10 串口分开。,1,嘉立创商品,https://item.szlcsc.com/24005615.html,按 X / Y 分时触发，记录位置和帧号。实测回零、换轴互锁及失步。,,,待询价
+E02,电控防护,立创 CH343P 串口工具,LCKFB-CH343P-USB-TO-TTL-TYPE-A · 选 3.3 V 逻辑 · 单独走 TX RX GND,1,嘉立创商品,https://item.szlcsc.com/52777183.html,先测 TX 空闲高电平。供电脚不相连。,,,待询价
+E06,电控防护,欧姆龙 G9SE-201 DC24,C2751268 · 双通道输入 · 两组瞬时安全输出 · 选受监控的手动复位。安装导轨另配。,1,嘉立创商品,https://item.szlcsc.com/2867500.html,必须核实际直流切断容量与容性浪涌、停止距离，必要时增加经评估且带反馈的接触器。,,,待询价
+E07,电控防护,欧姆龙 D4NS-1BF,2NC 门联锁 · 只设一扇可开门。其他盖板固定且遮光。另购匹配钥匙。,1,嘉立创选型,https://www.jlcfa.com/list/1147930143487800.html,两路强制断开。核开门时间内人员接触不到运动部件及光束。1AF 触点不同。,,,待询价
+E08,电控防护,欧姆龙 D4DS-K2,门联锁操作钥匙 · 垂直安装型。按门的运动方向配作。,1,嘉立创选型,https://www.jlcfa.com/list/1147930143487800.html,确保进入方向和插入行程。门未闭合时钥匙必须完全退出。,,,待询价
+E09,电控防护,施耐德 XB5AS8444,22 mm 安装孔 · 双常闭 2NC 蘑菇急停 · 旋转解锁,1,外部商品,https://www.se.com/us/en/product/XB5AS8444/emergency-stop-switching-off-harmony-xb5-plastic-red-mushroom-40mm-22mm-trigger-latching-turn-to-release-2nc/,两路常闭分别串入安全输入。复位后不能自行出光和移动。,,,待询价
+E10,电控防护,一佳 YJ139-LAY37-11BN 绿,复位瞬时按钮 · 取 NO 一组 · 标识联锁复位,1,嘉立创商品,https://www.jlcfa.com/item/1105227014708.html,核自复位和常开端子。按下再释放才完成复位。,,,待询价
+E11,电控防护,明纬 GST90A24-P1M,通用外置适配器 24 V 3.75 A 90 W · 驱动与安全支路。相机和激光按实物单独供电。,1,外部商品,https://www.digikey.cn/zh/products/detail/mean-well-usa-inc/GST90A24-P1M/7703720,核启动浪涌、总功率及回生电压。相机和激光单独适配。,,,待询价
+E12,电控防护,AC-C13 CN,国标三芯成品线 · 匹配 E11,1,外部商品,https://www.digikey.cn/zh/products/detail/same-sky-formerly-cui-devices/AC-C13-CN/3479179,核地线及 C13 与适配器输入端。套装含线可扣减。,,,待询价
+E05,电控防护,欧姆龙 SS-01GL2,4 只端限位及 2 只独立停车确认,6,嘉立创商品,https://item.szlcsc.com/7180434.html,端限位用常闭检测，停靠信号需交叉校验。独立安全联锁另设。,,,待询价
+E13,电控防护,脉冲与同步接口板,两轴 PUL / DIR / ENA、双路相机触发、双路激光门控、报警和开关输入,1,定制询价,https://www.jlc.com/,独立触发两台相机，按轴选择当前通道，保持硬件失效断光。,,,待询价
+E14,电控防护,直流保护和安全切断,含分支保护、熔断、接触器、端子和线材,1,嘉立创询价,https://www.jlcfa.com/offer/inquiry,由安全评估选直流触点、反馈回路和防重启。门锁与急停独立硬件切断。,,,待询价
+E15,电控防护,遮光防护与接缝,484 × 484 × 490 外包络，单门，按实测波长和功率定制,1,外部询价,https://www.protect-laserschutz.de/en/Laser_protection_curtains,透明显示仅为观察结构。核反射、截光、泄漏和联锁后才能出光。,,,待询价
+O01,光学采集,海康黑白工业相机,MV-CS050-10GM · GigE 全局快门 · 2448 × 2048,2,外部搜索,https://s.taobao.com/search?q=%E6%B5%B7%E5%BA%B7%20MV-CS050-10GM,装入对应随动头接收端，与激光器同一刚性基准。核外触发、低背插头和反射光成像。,https://www.hikrobotics.com/cn2/source/vision/document/2023/12/6/MV-CS050-10GM%28NPOE%29_20230508.pdf,1450,用户商品截图
+O02,光学采集,海康 C 口镜头,MVL-MF0824M-5MPE · 8 mm,2,外部搜索,https://s.taobao.com/search?q=MVL-MF0824M-5MPE,模型以前端到光心 38 mm 估算。确认调焦外形、暗角、入瞳、景深及实际测高灵敏度。,https://www.hikrobotics.com/cn2/source/vision/document/2023/9/14/MVL-MF0824M-5MPE_20230414.pdf,319,用户商品截图
+O03,光学采集,镭得均匀线激光器,LDLY1670 · 520 nm · Ø16 × 70 · X 全角 45° 和 Y 全角 40° 各一,2,外部搜索,https://s.taobao.com/search?q=LDLY1670%20520nm,确认定制扇角、线宽、工作距离、门控、功率及激光等级，定制差价未计。,,799,用户基础款截图
+O04,光学采集,相机 P7 触发电源线,6 芯相机电源及触发线，随动高柔型，低背弯头,2,外部搜索,https://s.taobao.com/search?q=HIKROBOT%20P7%206pin,以实物复核插头突出量，校核向上引出空间。,,,待询价
+O05,光学采集,GigE 千兆锁紧高柔线,工业千兆高柔线，锁紧式侧出，按实际拖线行程定长,2,外部搜索,https://s.taobao.com/search?q=HIKROBOT%20GigE%20RJ45,用实物做接口、端点净空和重复弯折试验。,,,待询价
+O07,光学采集,双激光原厂恒流电源与门控转接,一套含两路独立恒流电源和门控线,1,外部搜索,https://s.taobao.com/search?q=LDLY1670%20TTL,相机与激光线序按实物逐一确认。,,,待询价
+O06,光学采集,相机稳压电源,按相机实物供电版本配套,2,嘉立创询价,https://www.jlcfa.com/offer/inquiry,核 12 V 输入型号、功率及极性。,,,待询价
+T01,标定与主机,标定与验收治具,棋盘板、平面板、量块、百分表、试验短弧件,1,嘉立创询价,https://www.jlcfa.com/offer/inquiry,分层标光面，验证重复性、齿隙、端点和弧轨径向跳动。,,,待询价
+T02,标定与主机,实验室电脑与显示器,双 GigE 独立网口、采图程序与结果显示,1,自备,,核两路并发带宽，必要时另配网卡。,,0,自备
