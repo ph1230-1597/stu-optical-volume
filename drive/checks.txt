@@ -1,0 +1,18 @@
+Cover 484 x 484 x 490 before latch and trim. Dimensions in mm.
+Moving loops concept only, not included in mechanical clearance or bend checks.
+Control assembly is separate. Min separation to cover (16.0, 'Control plinth', 'Shield wall')
+Nominal layout bounds [-242. -267.    0.] [242. 242. 490.]
+Nominal layout bounds [258. -66.   0.] [646. 104. 404.]
+X 561 poses | other axis parked, excludes own guide interface
+structure min AABB separation (7.326639024703439, 'Carriage', 'Limit switch')
+ends min AABB separation (6.0, 'Carriage', 'Arc socket')
+view min AABB separation (44.30337078651685, 'vision', 'LDLY1670')
+fan min AABB separation (17.214568293798926, 'fan', '8 mm lens')
+min width z120 159.10056613581423
+Y 561 poses | other axis parked, excludes own guide interface
+structure min AABB separation (3.500005510648407, 'V roller', 'Shield lid')
+ends min AABB separation (2.421881557878436, 'Carriage', 'Switch flag')
+view min AABB separation (62.22471910112358, 'vision', 'LDLY1670')
+fan min AABB separation (9.217980751562052, 'fan', '8 mm lens')
+min width z120 170.37546559317647
+max abs u,v at 8mm; available 1224,1024 [1016.09778415  962.43464486]

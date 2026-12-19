@@ -1,0 +1,12 @@
+CAD envelope with cover 484 x 484 x 490. Dimensions in mm.
+X 561 poses | other axis parked, excludes own guide interface
+structure min AABB separation (13.180480214150379, 'Drive cap', 'Camera back plate')
+view min AABB separation (44.30337078651685, 'vision', 'LDLY1670')
+fan min AABB separation (17.214568293798926, 'fan', '8 mm lens')
+min width z120 159.10056613581423
+Y 561 poses | other axis parked, excludes own guide interface
+structure min AABB separation (11.351128287492656, 'Carriage', 'Arch post')
+view min AABB separation (62.22471910112358, 'vision', 'LDLY1670')
+fan min AABB separation (9.217980751562052, 'fan', '8 mm lens')
+min width z120 170.37546559317647
+max abs u,v at 8mm; available 1224,1024 [1016.09778415  962.43464486]
