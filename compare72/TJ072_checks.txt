@@ -1,0 +1,20 @@
+TJ072 | mm | head, 8 mm lens, 25 deg | camera rays to scan stripe only
+Nominal rigid envelopes, no flexible loops, deflection, braking travel, optical tolerances or internal joints
+X 561 samples, other axis parked
+all to fixed (6.181288382674694, 'MV-CS050-10GM', 'Shield wall')
+add-on to fixed (6.181288382674694, 'MV-CS050-10GM', 'Shield wall')
+all to axis ends (6.0, 'Carriage', 'Arc socket')
+add-on to laser (11.45, 'Head loom', 'Yoke')
+camera rays (9.812090740933428, 'segment', 'Side clamp')
+fan (27.613289813529356, 'segment', 'Knee brace')
+max |u|,|v| full stripe +/-65 z0..120 (available 1224,1024) [1064.78567325  455.06357233]
+corner ray-plane angle 18.604320150233473 32.494566789655515
+Y 561 samples, other axis parked
+all to fixed (3.500005510648407, 'V roller', 'Shield lid')
+add-on to fixed (6.181288382674694, 'MV-CS050-10GM', 'Shield wall')
+all to axis ends (2.421881557878436, 'Carriage', 'Switch flag')
+add-on to laser (11.45, 'Head loom', 'Yoke')
+camera rays (9.812090740933428, 'segment', 'Side clamp')
+fan (28.654390519043147, 'segment', 'Knee brace')
+max |u|,|v| full stripe +/-65 z0..120 (available 1224,1024) [1064.78567325  455.06357233]
+corner ray-plane angle 18.604320150233473 32.494566789655515
