@@ -737,7 +737,76 @@ footer{margin-top:22px}
 }
 @media(max-width:540px){.bar nav{gap:0}.bar nav button{padding:0;font-size:11px}.bar nav button.active75{font-size:11px}}
 @media(max-width:340px){.bar nav button,.bar nav button.active75{font-size:10px}#lab #viewList button{padding:5px}#lab #speed{max-width:80px}}
-</style></head>
+</style><style>
+#lab #clock75{background:#e6f4f1;color:#096d68;border:1px solid #cde8e4;padding:6px 10px;font-size:12px;font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}
+#lab #speed{max-width:125px}
+#lab #railSetup{padding-bottom:14px;border-bottom:1px solid #e1e8ed;display:grid;gap:10px;flex:none;color:#16374b;font-size:13px}
+#railSetup>.fpsTitle75,#railSetup>label:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:6px}
+#railSetup>.fpsTitle75 span{font-size:11px;color:#5f7784}
+#lab #railSetup select,#lab #legSec75{font-family:inherit;font-weight:500;font-size:12px;min-width:0;width:145px;max-width:70%;padding:6px 7px;border:1px solid #cbdce1;color:#22455b;background:white;border-radius:7px}
+#clockFacts75{display:grid;grid-template-columns:1fr 1fr;background:#eff7f6;gap:10px;padding:10px;border-radius:9px}
+#clockFacts75 span,#clockFacts75 b{display:block;font-size:12px;font-variant-numeric:tabular-nums;color:#51707c}
+#clockFacts75 b{font-size:15px;color:#096d68;margin-top:2px}
+#lab #railSetup #duration{width:100%;margin:0;accent-color:#098880}
+#lab #durationInfo{line-height:1.7;color:#4d697a;font-variant-numeric:tabular-nums}
+#durationInfo strong{color:#b25420}
+#railSetup summary,#compare75 summary{font-size:12px;color:#517080;cursor:pointer}
+.fpsAct75{display:flex;flex-wrap:wrap;gap:5px}
+#lab .fpsAct75 button,#compare75 button{font:inherit;font-size:12px;cursor:pointer;border-radius:6px;background:#eff6f6;color:#136862;box-shadow:none;border:1px solid #c7e1df;padding:6px 9px;white-space:nowrap}
+#lab .fpsAct75 button:first-child,#compare75 button:hover,#lab #clock75:hover{background:#087b77;color:white;border-color:#087b77}
+#compare75{padding:0;max-height:92dvh;width:min(920px,95vw);border:0;border-radius:16px;color:#16374b;background:white;box-shadow:0 22px 90px #08283d35;font-size:14px;overscroll-behavior:contain;line-height:1.6}
+#compare75::backdrop{background:#0b263880;backdrop-filter:blur(3px)}
+#compare75 .cpTop75,.cpLabel75,.cpBatch75{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.cpTop75{position:sticky;top:0;background:#fff;z-index:1;padding:17px 24px 12px;border-bottom:1px solid #e0eaed}
+#compare75 h2{font-size:21px;color:#12354c;margin:3px 0 0}
+#compare75 small,.cpLabel75 span{font-size:12px;color:#597482}
+#compare75 #close75{font-size:24px;width:34px;height:34px;padding:0;line-height:1}
+.cpMain75{padding:16px 24px 22px}
+.cpSum75{background:#e8f6f2;color:#17665f;padding:10px 14px;font-size:13px;border-radius:8px}
+.cpTable75{overflow:auto;margin:12px 0 16px}
+#compare75 table{width:100%;min-width:710px;border-collapse:collapse;font-variant-numeric:tabular-nums;line-height:1.5}
+#compare75 td,#compare75 th{white-space:nowrap;font-size:13px;padding:8px 6px;border:0;border-bottom:1px solid #e1e9ed;text-align:right}
+#compare75 td:first-child,#compare75 th:first-child{text-align:left}
+#compare75 th{font-size:12px;color:#617988;background:white}
+#compare75 td button{padding:3px 8px}
+#compare75 .cpOn75 td{background:#f1f9f8;font-weight:650;color:#066c66}
+.cpLabel75{flex-wrap:wrap;gap:4px}
+.cpLabel75 i{background:#0f857e;display:inline-block;height:10px;width:10px;border-radius:2px;margin-right:5px}
+.cpLabel75 i+i{background:#f28c5b}
+.cpMaps75{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:8px 0}
+#compare75 figure{margin:0;background:#f2f6f8;border-radius:8px;text-align:center;padding:5px 0 9px}
+#compare75 canvas{display:block;max-width:100%;width:170px;height:auto;margin:auto;image-rendering:pixelated;position:static}
+.cpMaps75 figcaption{color:#475e70;font-size:12px}
+#compare75 p{color:#536c7b;font-size:12px;margin:6px 0;line-height:1.65}
+#compare75 details{margin:9px 0 14px}
+.cpBatch75{border-top:1px solid #e2e9ec;padding-top:14px;font-size:13px}
+@media(max-width:1200px){#lab #clock75 span{display:none}#lab .transportRow{gap:7px}#lab #clock75{margin-left:auto}#lab #speed{margin-left:0}}
+@media(max-width:640px){#lab .transportRow{flex-wrap:wrap}#lab .transportGroup{flex:auto;justify-content:space-between}#lab #clock75,#lab #speed{font-size:11px;padding:4px 5px}#lab #speed{margin-left:auto}#lab #clock75{margin-left:0}.cpMain75,.cpTop75{padding:12px}.cpBatch75{flex-wrap:wrap}.cpMaps75{grid-template-columns:1fr 1fr}}
+@media(max-width:475px){#lab .transportGroup{width:100%}#lab #clock75 span{display:inline}}
+
+@media(max-width:720px){
+ #compare75 .cpTable75{overflow:visible}
+ #compare75 table,#compare75 tbody{display:block;min-width:0;width:100%}
+ #compare75 thead{display:none}
+ #compare75 tbody tr{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:9px 0;padding:8px 10px;border:1px solid #dfe9ed;border-radius:9px}
+ #compare75 tbody tr.cpOn75{background:#f1f9f8;border-color:#9bcec8}
+ #compare75 td{border:none;padding:0;font-size:12px;text-align:left;line-height:1.45}
+ #compare75 td:first-child{grid-column:1/3;font-weight:650;font-size:14px;align-self:center}
+ #compare75 td:last-child{grid-area:1/3/2/4;text-align:right;align-self:center}
+ #compare75 td:nth-child(2){display:none}
+ #compare75 td:nth-child(3)::before{content:"触发 fps"}
+ #compare75 td:nth-child(4)::before{content:"帧 / 轴"}
+ #compare75 td:nth-child(5)::before{content:"双轴净时"}
+ #compare75 td:nth-child(6)::before{content:attr(data-interval)}
+ #compare75 td:nth-child(7)::before{content:"直接命中"}
+ #compare75 td:nth-child(8)::before{content:"体积偏差"}
+ #compare75 td::before{display:block;font-size:11px;font-weight:400;color:#5e7581}
+ #compare75 td:first-child::before,#compare75 td:last-child::before{display:none}
+ #compare75 td:first-child::after{content:attr(data-target);color:#637989;font-weight:400;font-size:11px;margin-left:6px}
+ #compare75 td button{padding:4px 12px}
+}
+</style>
+</head>
 <body><header><div class="wrap bar"><button class="logo" onclick="go(0)" aria-label="stu光电体积测量 首页"><svg width="36" height="39" viewBox="0 0 40 40"><path d="M20 1.5 37 11 20 20.5 3 11Z" fill="#1bc7b1"/><path d="M3 15l15 8.5v15L3 30Z" fill="#008684"/><path d="M22 23.5 37 15v7.5L22 31Z" fill="#08b4ab"/><path d="m22 34.5 15-8.3V30l-15 8.5Z" fill="#163d51"/></svg>stu光电体积测量<small>7.5</small></button><nav></nav><span class="offline75">离线仿真</span></div></header>
 <main class="wrap"><section id="tiltUi" aria-label="随动测头相机倾角" hidden>
  <div class="tiltBlock"><div class="tiltTitle"><svg viewBox="0 0 42 38" aria-hidden="true"><rect x="25" y="2" width="9" height="15" rx="2" fill="#067b6a"/><path d="M29.5 18v17" stroke="#07ab81" stroke-width="2"/><g transform="rotate(-33 13 17)"><rect x="6" width="14" height="12" rx="2.5" fill="#244359"/><rect x="8" y="12" width="10" height="5" rx="1" fill="#5495b8"/></g><path d="M14 18 30 35" stroke="#8053af" stroke-width="1.7" stroke-dasharray="3 2"/><path d="M8 35h30" stroke="#64859a" stroke-width="1.5"/></svg><div><b>相机内倾</b><small>相对激光主射线</small></div></div>
@@ -774,7 +843,7 @@ footer{margin-top:22px}
      <button onclick="seek(0)" id="start" title="首帧" aria-label="首帧"></button><button onclick="nudge(-1)" id="prevFrame" aria-label="上一帧" title="上一帧 ←"></button>
      <button id="play" onclick="play()"></button>
      <button onclick="nudge(1)" id="nextFrame" aria-label="下一帧" title="下一帧 →"></button><button id="end" onclick="seek(END)" title="末帧" aria-label="末帧"></button></div>
-     <span class="hint75">← → 逐帧　·　空格播放</span><select id="speed" aria-label="播放速度" onchange="rate=+this.value;previousFrame=0;stepAccum=0"><option value="-1">1 帧/秒</option><option value="-5">5 帧/秒</option><option value="-10">10 帧/秒</option><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+     <button id="clock75" onclick="clockDock75()" title="相机采集参数 · 点击设置" aria-label="设置相机采集帧率"></button><select id="speed" aria-label="仅调整回放速度" title="只调整回放，不改变采集帧率" onchange="rate=+this.value;previousFrame=0;stepAccum=0"><option value="-1">回放 1 帧/秒</option><option value="-5">回放 5 帧/秒</option><option value="-10">回放 10 帧/秒</option><option value=".1">回放 0.1×</option><option value=".25">回放 0.25×</option><option value=".5">回放 0.5×</option><option value="1" selected>回放 1×</option><option value="2">回放 2×</option></select>
     </div>
    </div>
   </div>
@@ -795,9 +864,10 @@ footer{margin-top:22px}
      <button id="toAnalysis" class="toAnalysis" onclick="go(2)">查看顶面与竖壁盲区 <span>→</span></button>
     </div>
     <div id="setupPanel" hidden>
+     <div id="railSetup"></div>
      <div id="rawChoice"></div>
      <div id="tiltDock"></div>
-     <div id="railSetup"></div><div id="layerMore"></div>
+     <div id="layerMore"></div>
      <div id="poseRead"></div>
     </div>
   </div>
@@ -807,7 +877,8 @@ footer{margin-top:22px}
  <details class="manual75"><summary>如何读懂相机画面和采样数据</summary><div class="manualCols">
  <div><b>看画面</b><p>按 8 mm 镜头、3.45 μm 像元和 2448 × 2048 画幅做针孔投影。固定双机可切左前和右后机位，随动方案切轴时自动选取对应镜头。放大画面后可拖动平移。</p></div>
  <div><b>看光条</b><p>绿线是有效工件回光，灰蓝线是台面，橙线表示视线与光面夹角小于 5°。黑白模式显示可见光条，不区分类别。只投影台面和样件，未模拟机架挡光、反射强度、噪声与畸变。</p></div>
- <div><b>看帧号</b><p>可从速度菜单选 1、5 或 10 帧/秒逐帧播放。前 561 帧为 X 轴，后 561 帧为 Y 轴。双弧按台面截距等距采样，直弧按单轴用时等分。每帧用 1441 条射线检查照明、视场、遮挡和夹角。帧数及播放速度供仿真，覆盖分析另用连续轨迹估算。</p></div>
+ <div><b>看帧号</b><p>点播放栏的 fps 调整采集。默认 20 fps，每轴 561 帧，先 X 后 Y。双弧按台面截距等距采样，直弧按时间等分。每帧用 1,441 条射线检查照明、视场、遮挡和夹角。方向键逐帧，空格播放，回放倍速只改变浏览速度。扫描设置里的「帧率与覆盖对比」按离散帧计算，盲区分析主图按连续轨迹估算。
+</p></div>
  </div></details>
 </section>
 <section id="page" hidden></section>
@@ -2929,7 +3000,7 @@ function showAngle(q){
  all('#probe circle').forEach((e,i)=>e.setAttribute('cy',177-values[i]*4.1))
 }
 function compareTable(){
- const rows=[['相机分工','两台共同观察每次扫描','X、Y 各一台，只采当前轴'],['单件名义采图量','2,244 张 · 1,122 对','1,122 张 · 每轴 561 张'],['光学关系','光平面相对相机变化','前端中心齐平，内倾可调，基线 42 mm'],['每帧定位','台面外参固定，标定各角的光面','先求头内轮廓，再按弧角变换到台面'],['运动负载','激光与悬臂','另加相机、镜头、共用支架与随动线'],['当前限制','局部视角接近共面','单轴单视角，凹槽和孔壁可能挡住光条']]
+ const rows=[['相机分工','两台共同观察每次扫描','X、Y 各一台，只采当前轴'],['单件名义采图量',(4*LEG)+' 张 · '+(2*LEG)+' 对',(2*LEG)+' 张 · 每轴 '+LEG+' 张'],['光学关系','光平面相对相机变化','前端中心齐平，内倾可调，基线 42 mm'],['每帧定位','台面外参固定，标定各角的光面','先求头内轮廓，再按弧角变换到台面'],['运动负载','激光与悬臂','另加相机、镜头、共用支架与随动线'],['当前限制','局部视角接近共面','单轴单视角，凹槽和孔壁可能挡住光条']]
  return '<div class="list planTable"><table><thead><tr><th>同一测量任务</th><th>固定双机</th><th>随动双头</th></tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
 }
 
@@ -2984,7 +3055,7 @@ function drive(){
  '<div class="list"><table><thead><tr><th>一次测量行程</th><th>X　左 → 右</th><th>Y　后 → 前</th></tr></thead><tbody>'+[
  ['滑车半径 R','834 mm','876 mm'],['内齿节圆半径 Rg','842 mm','884 mm'],['滑车中心弧长','275.47 mm','289.34 mm'],['节圆滚动长度','278.11 mm','291.98 mm'],['电机转数（绝对值）','5.533 圈','5.809 圈'],['单程指令脉冲','17,705','18,588']].map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+
  '<div class="formula">θ = atan(q / 420)　·　Rg = R + 8<br>N = round(|θ − θ₀| × Rg × 3200 / (16π))</div><p>q 是台面截距，两轴均从 +70 mm 起，依次向 −70 mm 采集。θ₀ 是对应起点弧度。按 3,200 脉冲/圈，逐帧用累计目标值之差发脉冲。方向独立取符号并在断光状态下校验。开环脉冲无法证实真实位置。</p>'),
- panel('分时动作','<div class="sequence">'+['保持断光，确认 X 车在右端、Y 车在后端。','Y 车停靠，X 从右向左采集 561 帧。','断光，确认 X 车在左端，检查换轴条件。','Y 从后向前采集 561 帧，结束后断光停机。'].map((v,i)=>'<p><b>0'+(i+1)+'</b>'+v+'</p>').join('')+'</div><p>双弧的相邻台面截距为 0.25 mm。每次触发'+(moving?'当前轴的相机':'两台固定相机')+'。桌面仿真不含定位与停稳耗时，驱动方向、停靠与安全联锁须实测。</p><div class="gap"></div>'+btn('看齿轮啮合','detail(5)','Move3D')+' '+btn('查采购件','go(5)','ShoppingCart')))+
+ panel('分时动作','<div class="sequence">'+['保持断光，确认 X 车在右端、Y 车在后端。','Y 车停靠，X 从右向左采集 '+LEG+' 帧。','断光，确认 X 车在左端，检查换轴条件。','Y 从后向前采集 '+LEG+' 帧，结束后断光停机。'].map((v,i)=>'<p><b>0'+(i+1)+'</b>'+v+'</p>').join('')+'</div><p>双弧的相邻台面截距为 '+f75(140/(LEG-1),4)+' mm。每次触发'+(moving?'当前轴的相机':'两台固定相机')+'。桌面仿真不含定位与停稳耗时，驱动方向、停靠与安全联锁须实测。</p><div class="gap"></div>'+btn('看齿轮啮合','detail(5)','Move3D')+' '+btn('查采购件','go(5)','ShoppingCart')))+
  '<div class="gap"></div>'+split(panel('样机负载估算','<p>输入单车总质量、切向加速度、滚动阻力与线束拖力之和。按 ±9.46° 最陡上坡、传动效率 80% 和 2 倍余量估算轴端动态扭矩。</p><div class="loads">'+[['车重 / kg',moving?.75:.45],['加速度 / m·s⁻²',.2],['总阻力 / N',1]].map(([l,v],i)=>'<label>'+l+'<input id="load'+i+'" type="number" min="0" step="0.05" value="'+v+'" oninput="torque()"></label>').join('')+'</div><div id="torque"></div><p>默认数值为试算假设。公式为 2 × 0.008 × [m(a + g sin 9.46°) + F] / 0.8。忽略电机转子与轮系惯量，按滑车中心近似。实测启动力、运行转速下可用扭矩、偏载和轴端径向承载后再定电机。</p>'),
  panel('先试一段弧轨','<p>试做一套 X 轴短弧、四只轮和一台车。确认 V 槽无顶底、全程无卡滞，再调小齿轮侧隙。用百分表核对定位误差，带光源和实际线束检查掉电防滑与刹停距离。</p>'+kv('Y 轮至顶盖','3.50 mm')+kv('Y 车至限位触片','2.42 mm')+kv('X 车至本轴端件','6.00 mm')+'<p>仅为正常行程包围盒计算。尚未验证超程、轮轴挠曲和线束。装配或动态余量不足时须缩行程或修改端座，并重新校核。</p>'+dl(runName()+'_RFQ.md','下载询价参数')))+
  '<div class="gap"></div>'+note('电控接口','地阔星输出经 5 V 接口级接驱动。电机铭牌相电流与驱动峰值需换算。另设独立停靠确认、两端限位、断电防滑和硬件失效断光。'+a('驱动说明书',goods[1].ref)+'　'+a('电机商品与配套项',goods[0].url))
@@ -3461,7 +3532,7 @@ function tiltRefresh(){
  const id=tiltSample(),now=tiltScore(id),zero=tiltScore(id,0)
  const val=i=>now[i]+' 格'+(tiltKey()===0?'':now[i]===zero[i]?' (持平)':' ('+(now[i]>zero[i]?'+':'−')+Math.abs(now[i]-zero[i])+')')
  const second=section!==7,third=section===7||section===2||section===0&&both&&enhanced
- $('#tiltReadout').innerHTML='<b>'+id+' 顶面缺测</b>　'+[second?'双弧 '+val(2):'',third?'直弧 '+val(0):''].filter(Boolean).join('　·　')+'<small>'+(tiltKey()===0?'平行基准':'括号内为相对 0° 的增减')+'</small>'
+ $('#tiltReadout').innerHTML='<b>'+id+' 顶面缺测（连续轨迹）</b>　'+[second?'双弧 '+val(2):'',third?'直弧 '+val(0):''].filter(Boolean).join('　·　')+'<small>'+(tiltKey()===0?'平行基准':'括号内为相对 0° 的增减')+'</small>'
  $('#tiltSketch').innerHTML=[0,1].map(lensRaySketch).join('')
  $('#tiltOffset').textContent='X '+tiltProjection(0).toFixed(1)+' px，Y '+tiltProjection(1).toFixed(1)+' px'
  $('#tiltScope').textContent=section===2?'只调整表中两项「当前」方案。':section===0&&both?(enhanced?'调整随动双头和直弧补偿，固定双机不变。':'仅调整随动双头，原随轨沿用参考角度。'):'镜头前端位置固定，出光口与轨迹不变。'
@@ -4226,7 +4297,7 @@ function optics(){
  const study=bridge75.study(spec,castTree,bridgeCache[spec.id])
  const options=[{id:'A',name:'基本体'},{id:'B00',name:'原版槽孔件'},...libraryB,{id:'C',name:'曲面体'}]
  const select='<select id="hySpec" aria-label="选择对比样件" onchange="hySpec(this.value)">'+options.map(x=>'<option value="'+x.id+'" '+(x.id===spec.id?'selected':'')+'>'+x.id+'　'+x.name+'</option>').join('')+'</select>'
- const controls='<div class="hyPick">'+select+'<button onclick="go(0)">回工作台</button></div>'
+ const controls='<div class="hyPick">'+select+'<button onclick="compare75()">工作台帧率对比</button><button onclick="go(0)">回工作台</button></div>'
  const old=$('#page .lead')
  old.outerHTML=head('盲区分析','同一样件下对比顶面和竖壁。红色表示缺测，按连续轨迹估算。',controls)+
  '<section class="hyBox"><div class="hyLeft"><div class="hyTop"><div class="tabs" id="hyMode">'+['顶面盲区','竖壁盲区'].map((t,j)=>btn(t,'hyController.mode('+(2-j)+')')).join('')+'</div>'+btn('复位','hyController.reset()','','hyReset')+'</div>'+
@@ -5293,16 +5364,16 @@ function profileNow(cv,info,j){
 }
 
 function rigNotes(){
- return '<details class="manual75"><summary>直轨与弧轨的结构和时序</summary><p>顶部直段 140 mm，两端接 R160 弧轨，每端使用 33°。滑车带动悬臂，补偿关节抵消一部分侧扫转角。补偿版的单轴时间为 2.8 s 加两个弧段的时间，原随轨的单轴时间为 6.8 s。界面显示离散仿真帧，机构示意未校核实际电机时序。</p><p>前端中心距 42 mm，镜头前端与出光口齐平。X 滑车从右向左，Y 滑车从后向前。弧段中光面可能再次经过同一台面位置。</p><div class="dlset">'+btn('导出当前仿真轨迹','exportRoute()','Download')+(enhanced?tiltCad(5):dl('TJ075_arm.step','原随轨 STEP'))+'</div></details>'
+ return '<details class="manual75"><summary>直轨与弧轨的结构和时序</summary><p>顶部直段 140 mm，两端接 R160 弧轨，每端使用 33°。滑车带动悬臂，补偿关节抵消一部分侧扫转角。每轴 '+LEG+' 帧，净时长 '+f75(capture75.duration)+' s。顶部与两端弧段按扫描设置分配时间，机构示意未校核实际电机时序。</p><p>前端中心距 42 mm，镜头前端与出光口齐平。X 滑车从右向左，Y 滑车从后向前。弧段中光面可能再次经过同一台面位置。</p><div class="dlset">'+btn('导出当前仿真轨迹','exportRoute()','Download')+(enhanced?tiltCad(5):dl('TJ075_arm.step','原随轨 STEP'))+'</div></details>'
 }
 function exportRoute(){
- const a=[['帧号','轴','轴内帧','方案','滑车位置 mm','滑车角度 °','测头倾角 °','相机光轴角 °','台面截距 mm','Z60截距 mm','激光位置 mm','激光高度 mm','相机光心轴向位置 mm','光心高度 mm']]
+ const a=[['帧号','轴','轴内帧','方案','滑车位置 mm','滑车角度 °','测头倾角 °','相机光轴角 °','台面截距 mm','Z60截距 mm','激光位置 mm','激光高度 mm','相机光心轴向位置 mm','光心高度 mm','目标帧率 fps','仿真触发 fps','轴内时间 s','仿真时间 s (换轴间隔为一帧)','帧间隔 ms','滑车帧间位移绝对值 mm','滑车帧间速率 mm/s','单轴净用时 s','采样方式']]
  const modes=station===2?[0,1,3]:[station]
  for(let f=0;f<=END;f++)for(let k of modes){
    const s=scanState(f),p=capturePose(k,s),deg=180/Math.PI
-   const x=k===3?(aimFraction(program(),s.f)*2-1)*aimMotion.S:s.angle*(834+42*s.axis)
+   const x=pos75(k,s.axis,s.n/(LEG-1)),delta=s.n?Math.abs(x-pos75(k,s.axis,(s.n-1)/(LEG-1))):null,t=capture75
    a.push([f+1,'XY'[s.axis],s.n+1,planText[k]+(k===3?(enhanced?'补偿':'原随轨'):''),
-     ...[x,(p.guide??p.angle)*deg,p.angle*deg,k===0?null:p.phi*deg,p.l-p.z*p.s/p.c,p.l-(p.z-60)*p.s/p.c,p.l,p.z,k===0?null:p.eye,k===0?null:p.eh].map(x=>x==null?'':x.toFixed(6))])
+     ...[x,(p.guide??p.angle)*deg,p.angle*deg,k===0?null:p.phi*deg,p.l-p.z*p.s/p.c,p.l-(p.z-60)*p.s/p.c,p.l,p.z,k===0?null:p.eye,k===0?null:p.eh,t.target,t.hz,s.n/t.hz,f/t.hz,1000/t.hz,delta,s.n?delta*t.hz:null,t.duration].map(x=>x==null?'':x.toFixed(6)),t.mode==='count'?'固定帧数':'固定时间'])
  }
  save(new Blob(['\ufeff'+a.map(r=>r.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),'stu光电体积测量_7.5_'+planText[station]+'_单程轨迹.csv')
 }
@@ -5330,7 +5401,232 @@ function inspectAnalysis(){
  openCamera(true)
 }
 
-const LEG=561,END=2*LEG-1, LEGS=['X 轴','Y 轴'],arrows=['右 → 左','后 → 前']
+// A leg spans N-1 trigger intervals. The next camera starts one interval later.
+const fpsLimit75=24.2
+function timing75(target,mode='count',seconds=28){
+ const hz=Math.min(fpsLimit75,Math.max(1,target)),fixed=mode==='time'
+ const steps=fixed?Math.floor(seconds*hz+1e-8):560
+ const duration=fixed?seconds:steps/hz
+ return {mode,target:hz,seconds,n:steps+1,hz:steps/duration,duration}
+}
+let capture75=timing75(20),LEG=capture75.n,END=2*LEG-1
+const f75=(x,d=2)=>String(+x.toFixed(d))
+function pos75(k,axis,r){
+ return k===3?(aimFraction(program(),1-r)*2-1)*aimMotion.S:Math.atan((70-140*r)/420)*(834+42*axis)
+}
+function metrics75(t,k){
+ const straight=k===3,fraction=straight?(enhanced?2.8/(sideSecs*2+2.8):70/aimMotion.S):0
+ let max=0,mid=0
+ for(let i=1,x=pos75(k,1,0);i<t.n;i++){
+   const y=pos75(k,1,i/(t.n-1)),delta=Math.abs(x-y)
+   max=Math.max(max,delta)
+   if(Math.max(Math.abs(x),Math.abs(y))<=70)mid=Math.max(mid,delta)
+   x=y
+ }
+ const top=fraction*t.duration
+ return {max,mid,top,side:(t.duration-top)/2,mean:straight?140/(t.hz*top):140/(t.n-1),speed:max*t.hz}
+}
+function clockPanel75(){
+ const t=capture75,show=station===2||station===3
+ return '<div class="fpsTitle75"><b>相机采集</b><span>MV-CS050-10GM</span></div>'+
+ '<label for="target75">目标帧率<select id="target75" onchange="updateClock75()">'+[5,10,15,20,22,24,24.2].map(v=>'<option '+(v===t.target?'selected ':'')+'value="'+v+'">'+v+' fps'+(v===20?' · 推荐':v===24.2?' · 上限':'')+'</option>').join('')+'</select></label>'+
+ '<label for="policy75">采样方式<select id="policy75" onchange="updateClock75()"><option value="count">固定 561 帧 / 轴</option><option value="time" '+(t.mode==='time'?'selected':'')+'>固定单轴时间</option></select></label>'+
+ '<label for="legSec75" '+(t.mode==='time'?'':'hidden')+'>单轴秒数<input id="legSec75" type="number" min="10.8" max="60" step="0.01" value="'+t.seconds+'" onchange="updateClock75()" onkeydown="if(event.key===\'Enter\')this.blur()"></label>'+
+ '<div id="clockFacts75"></div>'+
+ (show&&enhanced?'<div class="row75"><label for="duration">单侧弧段分配</label><b id="sideVal"></b></div><input id="duration" type="range" min="2" max="7" step=".5" value="'+sideSecs+'" oninput="setDuration(+this.value)">':'')+
+ '<small id="durationInfo"></small>'+
+ '<div class="fpsAct75"><button onclick="compare75()">帧率与覆盖对比 ↗</button><button onclick="exportRoute()">轨迹 CSV ↓</button></div>'+
+ '<details><summary>帧率上限与计时口径</summary><p>海康 2448 × 2048 · Mono 8，全幅标称最高 24.2 fps。建议 20 fps 起测，核对曝光、帧号、时间戳和丢帧。两台固定相机同时工作时应分开接入独立千兆链路。</p><p>单轴含起止帧。定时模式取整拍摄间隔数，再均分全段，仿真触发频率不会超出目标。双轴净时长仅计两段首末帧之差，时间轴另留一个触发间隔切轴，实机另计停稳、换轴与处理时间。</p><p>回放只调显示速度。1× 按仿真时钟推进，若显卡渲染不及可能跳过显示帧，可用左右方向键逐帧核查。直段均距按 140 mm 除以名义间隔数，峰值为实际相邻帧最大位移。滑车速度按帧间差分，电机能力尚待实测。</p></details>'
+}
+function updateClock75(){
+ const s=state(),r=s.n/(LEG-1),input=$('#legSec75')
+ const sec=Number.isFinite(input.valueAsNumber)?Math.min(60,Math.max(10.8,Math.round(input.valueAsNumber*100)/100)):capture75.seconds
+ capture75=timing75(+$('#target75').value,$('#policy75').value,sec)
+ LEG=capture75.n;END=2*LEG-1
+ phase=s.axis*LEG+Math.round(r*(LEG-1));trioPhase='';pause()
+ refresh();syncNow(state())
+}
+async function clockDock75(){
+ pause()
+ if(document.fullscreenElement)await document.exitFullscreen()
+ $('#viewer').classList.remove('maxed')
+ panelMode(1);$('#setupPanel').scrollTop=0
+ $('#target75').focus({preventScroll:true})
+ if(innerWidth<900)$('#railSetup').scrollIntoView({block:'center'})
+}
+function clockRead75(){
+ const t=capture75,k=station===2?3:station,m=metrics75(t,k)
+ $('#time').max=$('#frameNo').max=END+1
+ $('.frameNum span').textContent='/ '+(END+1)
+ $('#clock75').innerHTML=f75(t.hz,3)+' fps <span>· 双轴 '+f75(2*t.duration)+' s</span> ▾'
+ const mark=(title,value)=>'<div><span>'+title+'</span><b>'+value+'</b></div>'
+ $('#clockFacts75').innerHTML=mark('仿真触发',f75(t.hz,3)+' fps')+mark('帧间隔',f75(1000/t.hz)+' ms')+mark('每轴 '+f75(t.duration)+' s',LEG+' 帧')+mark('双轴净用时',f75(2*t.duration)+' s')
+ if($('#sideVal'))$('#sideVal').textContent=f75(m.side)+' s · '+f75(m.side/t.duration*100,1)+'%'
+ const mb=t.hz*2448*2048/1e6
+ $('#durationInfo').innerHTML=(station===2?'直弧方案 · ':'')+(k===3?'顶部 '+f75(m.top)+' s · 每侧弧段 '+f75(m.side)+' s<br>直段均距 / 最大 '+m.mean.toFixed(3)+' / '+m.mid.toFixed(3)+' mm':'台面截距步长 '+m.mean.toFixed(3)+' mm')+
+ '<br>'+(k===3?'全轨':'Y 轨')+'帧间峰速 '+f75(m.speed,1)+' mm/s<br>单机原始图像 '+mb.toFixed(1)+' MB/s'+(t.hz>22?' <strong>接近千兆上限</strong>':'')+
+ (k===0?'<br>固定双机同时采集，合计 '+(mb*2).toFixed(1)+' MB/s':'')
+}
+
+// Independent virtual captures, using the same rays, projection and occlusion tests as the viewfinder.
+function trace75(m,poses,fixed,progress){
+ const ray=castTree(m),W=260,S=W*W,limit=Math.sin(Math.PI/36)
+ const measured=new Float32Array(S).fill(-1),ref=new Float32Array(S),map=new Uint8Array(S)
+ let total=0,ideal=0,hits=0,vol=0,empty=0
+ for(let y=0;y<W;y++)for(let x=0;x<W;x++){
+   const a=(x+.5)*.5-65,b=(y+.5)*.5-65,z=200*(1-ray(a,b,200,a,b,0))
+   if(z>1e-5){ref[x+W*y]=z;total++;ideal+=z*.25}
+ }
+ for(let n=0;n<poses.length;n++){
+   if(progress&&!(n%100))progress(n/poses.length)
+   const p=poses[n],ox=p.j?0:p.l,oy=p.j?p.l:0,end=p.l-p.z*p.s/p.c,width=p.z*p.fan/p.c
+   const lenses=fixed?[lensPose(p,-1),lensPose(p,1)]:[lensPose(p)]
+   for(let i=0;i<=1440;i++){
+     const f=(i/720-1)*width,tx=p.j?f:end,ty=p.j?end:f
+     const t=ray(ox,oy,p.z,tx,ty,0)
+     if(ray.wall)continue
+     const x=ox+(tx-ox)*t,y=oy+(ty-oy)*t,z=p.z*(1-t)
+     if(x< -65||y< -65||x>=65||y>=65)continue
+     const cell=Math.floor((x+65)*2)+W*Math.floor((y+65)*2)
+     if(measured[cell]>=z)continue
+     for(const cam of lenses){
+       const [u,v,d]=cam.project(x,y,z)
+       if(d<=0||u<0||u>=2448||v<0||v>=2048)continue
+       const at=cam.at,a=at[0]-x,b=at[1]-y,c=at[2]-z
+       if(Math.abs((p.j?b:a)*p.c-c*p.s)<limit*Math.hypot(a,b,c))continue
+       if(ray(x,y,z,at[0],at[1],at[2])<1-1e-8)continue
+       measured[cell]=z;break
+     }
+   }
+ }
+ // Truth is used to score only. Reconstruction also uses independently observed zero-height table points.
+ const near=[]
+ for(let dx=-4;dx<=4;dx++)for(let dy=-4;dy<=4;dy++){
+   const dd=dx*dx+dy*dy
+   if(dd>0&&dd<=16)near.push({dx,dy,dd})
+ }
+ near.sort((a,b)=>a.dd-b.dd)
+ for(let i=0;i<S;i++){
+   let z=measured[i]
+   if(ref[i]){
+     if(z>0){hits++;map[i]=1}else map[i]=2
+   }
+   if(z<0){
+     let count=0,sum=0,last=16
+     const x=i%W,y=Math.floor(i/W)
+     for(const pt of near){
+       if(pt.dd>last)break
+       const a=x+pt.dx,b=y+pt.dy
+       if(a<0||b<0||a>=W||b>=W)continue
+       const h=measured[a+b*W]
+       if(h>=0){sum+=h;count++;last=pt.dd}
+     }
+     z=count?sum/count:0
+     if(!count&&ref[i])empty++
+   }
+   vol+=Math.max(0,z)*.25
+ }
+ return {hits,total,vol,ideal,empty,coverage:100*hits/total,bias:100*(vol/ideal-1),map}
+}
+function poses75(k,n){
+ const poses=[]
+ for(let j=0;j<2;j++)for(let i=0;i<n;i++){
+   const {l,z,s,c,phi,eye,eh,fan}=aimAt(j,k===3?program():k===1?7:0,1-i/(n-1))
+   poses.push({j,l,z,s,c,phi,eye,eh,fan})
+ }
+ return poses
+}
+function worker75(){
+ const text='const opticalF='+opticalF+';\n'+[castTree,lensPose,trace75].map(f=>f.toString()).join('\n')+
+ '\nonmessage=({data:{m,poses,fixed}})=>{const result=trace75(m,poses,fixed,r=>postMessage({r}));postMessage({result},[result.map.buffer])}'
+ const url=URL.createObjectURL(new Blob([text],{type:'text/javascript'}))
+ try{return new Worker(url)}finally{URL.revokeObjectURL(url)}
+}
+
+const report75="样件,名称,直弧补偿 · 42 mm 基线 · 默认内倾,目标 fps,仿真触发 fps,每轴帧数,单轴 s,双轴净时长 s,顶面投影格数 (0.5 mm 网格),直接命中格数,直接命中率 %,2 mm 邻域补点后仍缺样格数,网格参考体积 mm³,补点估算体积 mm³,相对网格偏差 %,绝对偏差 %,数据性质\r\nA,基本体,原时长,20,20.0,217,10.8,21.6,27000,13411,49.67037,0,438750.0,444724.5833,1.361728,1.361728,理想几何仿真 · 不代表实机精度\r\nA,基本体,推荐,20,20.0,561,28,56,27000,23814,88.2,0,438750.0,438750,0.0,0.0,理想几何仿真 · 不代表实机精度\r\nA,基本体,固定帧数提速,24.2,24.2,561,23.140496,46.280992,27000,23814,88.2,0,438750.0,438750,0.0,0.0,理想几何仿真 · 不代表实机精度\r\nA,基本体,固定时间加密,24.2,24.178571,678,28,56,27000,24920,92.2963,0,438750.0,438750,0.0,0.0,理想几何仿真 · 不代表实机精度\r\nA,基本体,20 fps 延长扫描,20,20.0,678,33.85,67.7,27000,24920,92.2963,0,438750.0,438750,0.0,0.0,理想几何仿真 · 不代表实机精度\r\nB00,原版槽孔件,原时长,20,20.0,217,10.8,21.6,32000,17175,53.67188,0,517305,522428.6667,0.990454,0.990454,理想几何仿真 · 不代表实机精度\r\nB00,原版槽孔件,推荐,20,20.0,561,28,56,32000,27876,87.1125,0,517305,517466.4375,0.031207,0.031207,理想几何仿真 · 不代表实机精度\r\nB00,原版槽孔件,固定帧数提速,24.2,24.2,561,23.140496,46.280992,32000,27876,87.1125,0,517305,517466.4375,0.031207,0.031207,理想几何仿真 · 不代表实机精度\r\nB00,原版槽孔件,固定时间加密,24.2,24.178571,678,28,56,32000,30037,93.86562,0,517305,517349.4167,0.008586,0.008586,理想几何仿真 · 不代表实机精度\r\nB00,原版槽孔件,20 fps 延长扫描,20,20.0,678,33.85,67.7,32000,30037,93.86562,0,517305,517349.4167,0.008586,0.008586,理想几何仿真 · 不代表实机精度\r\nB01,双肩长槽,原时长,20,20.0,217,10.8,21.6,32224,16977,52.68433,0,451220,453750.9792,0.560919,0.560919,理想几何仿真 · 不代表实机精度\r\nB01,双肩长槽,推荐,20,20.0,561,28,56,32224,28759,89.24714,0,451220,450728.5208,-0.108922,0.108922,理想几何仿真 · 不代表实机精度\r\nB01,双肩长槽,固定帧数提速,24.2,24.2,561,23.140496,46.280992,32224,28759,89.24714,0,451220,450728.5208,-0.108922,0.108922,理想几何仿真 · 不代表实机精度\r\nB01,双肩长槽,固定时间加密,24.2,24.178571,678,28,56,32224,30172,93.63208,0,451220,451299.5833,0.017637,0.017637,理想几何仿真 · 不代表实机精度\r\nB01,双肩长槽,20 fps 延长扫描,20,20.0,678,33.85,67.7,32224,30172,93.63208,0,451220,451299.5833,0.017637,0.017637,理想几何仿真 · 不代表实机精度\r\nB02,圆台方池,原时长,20,20.0,217,10.8,21.6,31426,17092,54.38809,0,453163,456040.875,0.635064,0.635064,理想几何仿真 · 不代表实机精度\r\nB02,圆台方池,推荐,20,20.0,561,28,56,31426,28036,89.21275,0,453163,456452.2083,0.725833,0.725833,理想几何仿真 · 不代表实机精度\r\nB02,圆台方池,固定帧数提速,24.2,24.2,561,23.140496,46.280992,31426,28036,89.21275,0,453163,456452.2083,0.725833,0.725833,理想几何仿真 · 不代表实机精度\r\nB02,圆台方池,固定时间加密,24.2,24.178571,678,28,56,31426,29415,93.60084,0,453163,456716.125,0.784072,0.784072,理想几何仿真 · 不代表实机精度\r\nB02,圆台方池,20 fps 延长扫描,20,20.0,678,33.85,67.7,31426,29415,93.60084,0,453163,456716.125,0.784072,0.784072,理想几何仿真 · 不代表实机精度\r\nB03,错层三阶,原时长,20,20.0,217,10.8,21.6,36736,19068,51.90549,0,496864,499506.7708,0.53189,0.53189,理想几何仿真 · 不代表实机精度\r\nB03,错层三阶,推荐,20,20.0,561,28,56,36736,32709,89.038,0,496864,497428.25,0.113562,0.113562,理想几何仿真 · 不代表实机精度\r\nB03,错层三阶,固定帧数提速,24.2,24.2,561,23.140496,46.280992,36736,32709,89.038,0,496864,497428.25,0.113562,0.113562,理想几何仿真 · 不代表实机精度\r\nB03,错层三阶,固定时间加密,24.2,24.178571,678,28,56,36736,34575,94.11749,0,496864,496746.0,-0.023749,0.023749,理想几何仿真 · 不代表实机精度\r\nB03,错层三阶,20 fps 延长扫描,20,20.0,678,33.85,67.7,36736,34575,94.11749,0,496864,496746.0,-0.023749,0.023749,理想几何仿真 · 不代表实机精度\r\nB04,折角双槽,原时长,20,20.0,217,10.8,21.6,30304,16062,53.0029,0,452096,454162.3542,0.457061,0.457061,理想几何仿真 · 不代表实机精度\r\nB04,折角双槽,推荐,20,20.0,561,28,56,30304,27210,89.79013,0,452096,452517.0,0.093122,0.093122,理想几何仿真 · 不代表实机精度\r\nB04,折角双槽,固定帧数提速,24.2,24.2,561,23.140496,46.280992,30304,27210,89.79013,0,452096,452517.0,0.093122,0.093122,理想几何仿真 · 不代表实机精度\r\nB04,折角双槽,固定时间加密,24.2,24.178571,678,28,56,30304,28464,93.92819,0,452096,452702.0,0.134042,0.134042,理想几何仿真 · 不代表实机精度\r\nB04,折角双槽,20 fps 延长扫描,20,20.0,678,33.85,67.7,30304,28464,93.92819,0,452096,452702.0,0.134042,0.134042,理想几何仿真 · 不代表实机精度\r\nB05,斜置方台,原时长,20,20.0,217,10.8,21.6,36880,19649,53.2782,0,502519,502575.0,0.011144,0.011144,理想几何仿真 · 不代表实机精度\r\nB05,斜置方台,推荐,20,20.0,561,28,56,36880,33824,91.71367,0,502519,503191.75,0.133876,0.133876,理想几何仿真 · 不代表实机精度\r\nB05,斜置方台,固定帧数提速,24.2,24.2,561,23.140496,46.280992,36880,33824,91.71367,0,502519,503191.75,0.133876,0.133876,理想几何仿真 · 不代表实机精度\r\nB05,斜置方台,固定时间加密,24.2,24.178571,678,28,56,36880,35187,95.40944,0,502519,503307.0208,0.156814,0.156814,理想几何仿真 · 不代表实机精度\r\nB05,斜置方台,20 fps 延长扫描,20,20.0,678,33.85,67.7,36880,35187,95.40944,0,502519,503307.0208,0.156814,0.156814,理想几何仿真 · 不代表实机精度\r\nB06,中脊对槽,原时长,20,20.0,217,10.8,21.6,35280,17697,50.16156,0,508182,510750.8542,0.505499,0.505499,理想几何仿真 · 不代表实机精度\r\nB06,中脊对槽,推荐,20,20.0,561,28,56,35280,30628,86.81406,0,508182,508446.375,0.052024,0.052024,理想几何仿真 · 不代表实机精度\r\nB06,中脊对槽,固定帧数提速,24.2,24.2,561,23.140496,46.280992,35280,30628,86.81406,0,508182,508446.375,0.052024,0.052024,理想几何仿真 · 不代表实机精度\r\nB06,中脊对槽,固定时间加密,24.2,24.178571,678,28,56,35280,32588,92.36961,0,508182,508592.2083,0.080721,0.080721,理想几何仿真 · 不代表实机精度\r\nB06,中脊对槽,20 fps 延长扫描,20,20.0,678,33.85,67.7,35280,32588,92.36961,0,508182,508592.2083,0.080721,0.080721,理想几何仿真 · 不代表实机精度\r\nB07,单坡长槽,原时长,20,20.0,217,10.8,21.6,34320,18567,54.09965,0,460800,462676.2595,0.407174,0.407174,理想几何仿真 · 不代表实机精度\r\nB07,单坡长槽,推荐,20,20.0,561,28,56,34320,31171,90.82459,0,460800,461165.2819,0.079271,0.079271,理想几何仿真 · 不代表实机精度\r\nB07,单坡长槽,固定帧数提速,24.2,24.2,561,23.140496,46.280992,34320,31171,90.82459,0,460800,461165.2819,0.079271,0.079271,理想几何仿真 · 不代表实机精度\r\nB07,单坡长槽,固定时间加密,24.2,24.178571,678,28,56,34320,32843,95.69639,0,460800,461165.6698,0.079355,0.079355,理想几何仿真 · 不代表实机精度\r\nB07,单坡长槽,20 fps 延长扫描,20,20.0,678,33.85,67.7,34320,32843,95.69639,0,460800,461165.6698,0.079355,0.079355,理想几何仿真 · 不代表实机精度\r\nB08,对坡双孔,原时长,20,20.0,217,10.8,21.6,34644,19180,55.36312,0,455068,454931.5959,-0.029974,0.029974,理想几何仿真 · 不代表实机精度\r\nB08,对坡双孔,推荐,20,20.0,561,28,56,34644,31685,91.45884,0,455068,455943.1617,0.192314,0.192314,理想几何仿真 · 不代表实机精度\r\nB08,对坡双孔,固定帧数提速,24.2,24.2,561,23.140496,46.280992,34644,31685,91.45884,0,455068,455943.1617,0.192314,0.192314,理想几何仿真 · 不代表实机精度\r\nB08,对坡双孔,固定时间加密,24.2,24.178571,678,28,56,34644,32886,94.92553,0,455068,455543.1113,0.104404,0.104404,理想几何仿真 · 不代表实机精度\r\nB08,对坡双孔,20 fps 延长扫描,20,20.0,678,33.85,67.7,34644,32886,94.92553,0,455068,455543.1113,0.104404,0.104404,理想几何仿真 · 不代表实机精度\r\nB09,偏心楔台,原时长,20,20.0,217,10.8,21.6,38020,21913,57.63546,0,503949.5909,506520.8259,0.510217,0.510217,理想几何仿真 · 不代表实机精度\r\nB09,偏心楔台,推荐,20,20.0,561,28,56,38020,35412,93.14045,0,503949.5909,507298.5706,0.664547,0.664547,理想几何仿真 · 不代表实机精度\r\nB09,偏心楔台,固定帧数提速,24.2,24.2,561,23.140496,46.280992,38020,35412,93.14045,0,503949.5909,507298.5706,0.664547,0.664547,理想几何仿真 · 不代表实机精度\r\nB09,偏心楔台,固定时间加密,24.2,24.178571,678,28,56,38020,36698,96.52288,0,503949.5909,507817.2562,0.767471,0.767471,理想几何仿真 · 不代表实机精度\r\nB09,偏心楔台,20 fps 延长扫描,20,20.0,678,33.85,67.7,38020,36698,96.52288,0,503949.5909,507817.2562,0.767471,0.767471,理想几何仿真 · 不代表实机精度\r\nB10,坡面与立柱,原时长,20,20.0,217,10.8,21.6,34560,17555,50.79572,0,529126,529344.3421,0.041265,0.041265,理想几何仿真 · 不代表实机精度\r\nB10,坡面与立柱,推荐,20,20.0,561,28,56,34560,30891,89.38368,0,529126,530111.6469,0.186278,0.186278,理想几何仿真 · 不代表实机精度\r\nB10,坡面与立柱,固定帧数提速,24.2,24.2,561,23.140496,46.280992,34560,30891,89.38368,0,529126,530111.6469,0.186278,0.186278,理想几何仿真 · 不代表实机精度\r\nB10,坡面与立柱,固定时间加密,24.2,24.178571,678,28,56,34560,32464,93.93519,0,529126,530192.7663,0.201609,0.201609,理想几何仿真 · 不代表实机精度\r\nB10,坡面与立柱,20 fps 延长扫描,20,20.0,678,33.85,67.7,34560,32464,93.93519,0,529126,530192.7663,0.201609,0.201609,理想几何仿真 · 不代表实机精度\r\nB11,交向双坡,原时长,20,20.0,217,10.8,21.6,39560,22104,55.87462,0,552068,552961.6918,0.161881,0.161881,理想几何仿真 · 不代表实机精度\r\nB11,交向双坡,推荐,20,20.0,561,28,56,39560,36456,92.15369,0,552068,552686.3793,0.112011,0.112011,理想几何仿真 · 不代表实机精度\r\nB11,交向双坡,固定帧数提速,24.2,24.2,561,23.140496,46.280992,39560,36456,92.15369,0,552068,552686.3793,0.112011,0.112011,理想几何仿真 · 不代表实机精度\r\nB11,交向双坡,固定时间加密,24.2,24.178571,678,28,56,39560,38027,96.12487,0,552068,552506.2304,0.07938,0.07938,理想几何仿真 · 不代表实机精度\r\nB11,交向双坡,20 fps 延长扫描,20,20.0,678,33.85,67.7,39560,38027,96.12487,0,552068,552506.2304,0.07938,0.07938,理想几何仿真 · 不代表实机精度\r\nB12,窄坡浅槽,原时长,20,20.0,217,10.8,21.6,29854,15977,53.51712,0,392102,393424.7927,0.337359,0.337359,理想几何仿真 · 不代表实机精度\r\nB12,窄坡浅槽,推荐,20,20.0,561,28,56,29854,27057,90.63107,0,392102,392766.107,0.169371,0.169371,理想几何仿真 · 不代表实机精度\r\nB12,窄坡浅槽,固定帧数提速,24.2,24.2,561,23.140496,46.280992,29854,27057,90.63107,0,392102,392766.107,0.169371,0.169371,理想几何仿真 · 不代表实机精度\r\nB12,窄坡浅槽,固定时间加密,24.2,24.178571,678,28,56,29854,28241,94.59704,0,392102,392433.649,0.084582,0.084582,理想几何仿真 · 不代表实机精度\r\nB12,窄坡浅槽,20 fps 延长扫描,20,20.0,678,33.85,67.7,29854,28241,94.59704,0,392102,392433.649,0.084582,0.084582,理想几何仿真 · 不代表实机精度\r\nB13,四孔中岛,原时长,20,20.0,217,10.8,21.6,35760,18969,53.0453,0,482956,482764.5,-0.039652,0.039652,理想几何仿真 · 不代表实机精度\r\nB13,四孔中岛,推荐,20,20.0,561,28,56,35760,33026,92.35459,0,482956,483683.7083,0.150678,0.150678,理想几何仿真 · 不代表实机精度\r\nB13,四孔中岛,固定帧数提速,24.2,24.2,561,23.140496,46.280992,35760,33026,92.35459,0,482956,483683.7083,0.150678,0.150678,理想几何仿真 · 不代表实机精度\r\nB13,四孔中岛,固定时间加密,24.2,24.178571,678,28,56,35760,34006,95.09508,0,482956,483611.25,0.135675,0.135675,理想几何仿真 · 不代表实机精度\r\nB13,四孔中岛,20 fps 延长扫描,20,20.0,678,33.85,67.7,35760,34006,95.09508,0,482956,483611.25,0.135675,0.135675,理想几何仿真 · 不代表实机精度\r\nB14,星环锥孔,原时长,20,20.0,217,10.8,21.6,39396,22210,56.37628,0,578708.3345,580480.4867,0.306225,0.306225,理想几何仿真 · 不代表实机精度\r\nB14,星环锥孔,推荐,20,20.0,561,28,56,39396,36651,93.03229,0,578708.3345,582481.9452,0.652075,0.652075,理想几何仿真 · 不代表实机精度\r\nB14,星环锥孔,固定帧数提速,24.2,24.2,561,23.140496,46.280992,39396,36651,93.03229,0,578708.3345,582481.9452,0.652075,0.652075,理想几何仿真 · 不代表实机精度\r\nB14,星环锥孔,固定时间加密,24.2,24.178571,678,28,56,39396,37901,96.2052,0,578708.3345,583174.792,0.771798,0.771798,理想几何仿真 · 不代表实机精度\r\nB14,星环锥孔,20 fps 延长扫描,20,20.0,678,33.85,67.7,39396,37901,96.2052,0,578708.3345,583174.792,0.771798,0.771798,理想几何仿真 · 不代表实机精度\r\nB15,长槽三孔,原时长,20,20.0,217,10.8,21.6,31008,17559,56.62732,0,397033,396090.5208,-0.237381,0.237381,理想几何仿真 · 不代表实机精度\r\nB15,长槽三孔,推荐,20,20.0,561,28,56,31008,28551,92.07624,0,397033,396756.1875,-0.06972,0.06972,理想几何仿真 · 不代表实机精度\r\nB15,长槽三孔,固定帧数提速,24.2,24.2,561,23.140496,46.280992,31008,28551,92.07624,0,397033,396756.1875,-0.06972,0.06972,理想几何仿真 · 不代表实机精度\r\nB15,长槽三孔,固定时间加密,24.2,24.178571,678,28,56,31008,29674,95.69788,0,397033,397272.2292,0.060254,0.060254,理想几何仿真 · 不代表实机精度\r\nB15,长槽三孔,20 fps 延长扫描,20,20.0,678,33.85,67.7,31008,29674,95.69788,0,397033,397272.2292,0.060254,0.060254,理想几何仿真 · 不代表实机精度\r\nB16,锥孔双槽,原时长,20,20.0,217,10.8,21.6,32116,17054,53.10126,0,457641.6881,463527.6221,1.286145,1.286145,理想几何仿真 · 不代表实机精度\r\nB16,锥孔双槽,推荐,20,20.0,561,28,56,32116,29536,91.96662,0,457641.6881,457665.4212,0.005186,0.005186,理想几何仿真 · 不代表实机精度\r\nB16,锥孔双槽,固定帧数提速,24.2,24.2,561,23.140496,46.280992,32116,29536,91.96662,0,457641.6881,457665.4212,0.005186,0.005186,理想几何仿真 · 不代表实机精度\r\nB16,锥孔双槽,固定时间加密,24.2,24.178571,678,28,56,32116,30690,95.55985,0,457641.6881,457645.3727,0.000805,0.000805,理想几何仿真 · 不代表实机精度\r\nB16,锥孔双槽,20 fps 延长扫描,20,20.0,678,33.85,67.7,32116,30690,95.55985,0,457641.6881,457645.3727,0.000805,0.000805,理想几何仿真 · 不代表实机精度\r\nB17,双排阶孔,原时长,20,20.0,217,10.8,21.6,37120,20177,54.35614,0,601187.6719,607547.1655,1.057822,1.057822,理想几何仿真 · 不代表实机精度\r\nB17,双排阶孔,推荐,20,20.0,561,28,56,37120,32849,88.49407,0,601187.6719,601401.1638,0.035512,0.035512,理想几何仿真 · 不代表实机精度\r\nB17,双排阶孔,固定帧数提速,24.2,24.2,561,23.140496,46.280992,37120,32849,88.49407,0,601187.6719,601401.1638,0.035512,0.035512,理想几何仿真 · 不代表实机精度\r\nB17,双排阶孔,固定时间加密,24.2,24.178571,678,28,56,37120,35103,94.56627,0,601187.6719,601391.1232,0.033842,0.033842,理想几何仿真 · 不代表实机精度\r\nB17,双排阶孔,20 fps 延长扫描,20,20.0,678,33.85,67.7,37120,35103,94.56627,0,601187.6719,601391.1232,0.033842,0.033842,理想几何仿真 · 不代表实机精度\r\nB18,同心围柱,原时长,20,20.0,217,10.8,21.6,32688,17861,54.64085,0,466544,470290.9167,0.803122,0.803122,理想几何仿真 · 不代表实机精度\r\nB18,同心围柱,推荐,20,20.0,561,28,56,32688,28780,88.04454,0,466544,469900.9167,0.719528,0.719528,理想几何仿真 · 不代表实机精度\r\nB18,同心围柱,固定帧数提速,24.2,24.2,561,23.140496,46.280992,32688,28780,88.04454,0,466544,469900.9167,0.719528,0.719528,理想几何仿真 · 不代表实机精度\r\nB18,同心围柱,固定时间加密,24.2,24.178571,678,28,56,32688,30501,93.30947,0,466544,470949.4792,0.944279,0.944279,理想几何仿真 · 不代表实机精度\r\nB18,同心围柱,20 fps 延长扫描,20,20.0,678,33.85,67.7,32688,30501,93.30947,0,466544,470949.4792,0.944279,0.944279,理想几何仿真 · 不代表实机精度\r\nB19,双耳立柱,原时长,20,20.0,217,10.8,21.6,26344,15424,58.54844,0,145026,145913.7917,0.61216,0.61216,理想几何仿真 · 不代表实机精度\r\nB19,双耳立柱,推荐,20,20.0,561,28,56,26344,24639,93.52794,0,145026,146210.2292,0.816563,0.816563,理想几何仿真 · 不代表实机精度\r\nB19,双耳立柱,固定帧数提速,24.2,24.2,561,23.140496,46.280992,26344,24639,93.52794,0,145026,146210.2292,0.816563,0.816563,理想几何仿真 · 不代表实机精度\r\nB19,双耳立柱,固定时间加密,24.2,24.178571,678,28,56,26344,25565,97.04297,0,145026,146612.4583,1.093913,1.093913,理想几何仿真 · 不代表实机精度\r\nB19,双耳立柱,20 fps 延长扫描,20,20.0,678,33.85,67.7,26344,25565,97.04297,0,145026,146612.4583,1.093913,1.093913,理想几何仿真 · 不代表实机精度\r\nB20,四角底座,原时长,20,20.0,217,10.8,21.6,32256,19168,59.4246,0,169848.0,174827.8333,2.931935,2.931935,理想几何仿真 · 不代表实机精度\r\nB20,四角底座,推荐,20,20.0,561,28,56,32256,30514,94.59945,0,169848.0,171394.4167,0.910471,0.910471,理想几何仿真 · 不代表实机精度\r\nB20,四角底座,固定帧数提速,24.2,24.2,561,23.140496,46.280992,32256,30514,94.59945,0,169848.0,171394.4167,0.910471,0.910471,理想几何仿真 · 不代表实机精度\r\nB20,四角底座,固定时间加密,24.2,24.178571,678,28,56,32256,31360,97.22222,0,169848.0,169837,-0.006476,0.006476,理想几何仿真 · 不代表实机精度\r\nB20,四角底座,20 fps 延长扫描,20,20.0,678,33.85,67.7,32256,31360,97.22222,0,169848.0,169837,-0.006476,0.006476,理想几何仿真 · 不代表实机精度\r\nB21,圆盘三孔,原时长,20,20.0,217,10.8,21.6,33230,20253,60.94794,0,133222.5,135413.125,1.644336,1.644336,理想几何仿真 · 不代表实机精度\r\nB21,圆盘三孔,推荐,20,20.0,561,28,56,33230,31433,94.59224,0,133222.5,134126.0417,0.67822,0.67822,理想几何仿真 · 不代表实机精度\r\nB21,圆盘三孔,固定帧数提速,24.2,24.2,561,23.140496,46.280992,33230,31433,94.59224,0,133222.5,134126.0417,0.67822,0.67822,理想几何仿真 · 不代表实机精度\r\nB21,圆盘三孔,固定时间加密,24.2,24.178571,678,28,56,33230,32610,98.13422,0,133222.5,134876.4583,1.241501,1.241501,理想几何仿真 · 不代表实机精度\r\nB21,圆盘三孔,20 fps 延长扫描,20,20.0,678,33.85,67.7,33230,32610,98.13422,0,133222.5,134876.4583,1.241501,1.241501,理想几何仿真 · 不代表实机精度\r\nB22,桥形双台,原时长,20,20.0,217,10.8,21.6,30832,16960,55.00778,0,211090,210092.9375,-0.47234,0.47234,理想几何仿真 · 不代表实机精度\r\nB22,桥形双台,推荐,20,20.0,561,28,56,30832,28495,92.42021,0,211090,210856.4583,-0.110636,0.110636,理想几何仿真 · 不代表实机精度\r\nB22,桥形双台,固定帧数提速,24.2,24.2,561,23.140496,46.280992,30832,28495,92.42021,0,211090,210856.4583,-0.110636,0.110636,理想几何仿真 · 不代表实机精度\r\nB22,桥形双台,固定时间加密,24.2,24.178571,678,28,56,30832,29978,97.23015,0,211090,211331.8542,0.114574,0.114574,理想几何仿真 · 不代表实机精度\r\nB22,桥形双台,20 fps 延长扫描,20,20.0,678,33.85,67.7,30832,29978,97.23015,0,211090,211331.8542,0.114574,0.114574,理想几何仿真 · 不代表实机精度\r\nB23,方座斜孔列,原时长,20,20.0,217,10.8,21.6,37648,23403,62.16266,0,190736.0,193203.5,1.293673,1.293673,理想几何仿真 · 不代表实机精度\r\nB23,方座斜孔列,推荐,20,20.0,561,28,56,37648,35569,94.47779,0,190736.0,192935.4167,1.153121,1.153121,理想几何仿真 · 不代表实机精度\r\nB23,方座斜孔列,固定帧数提速,24.2,24.2,561,23.140496,46.280992,37648,35569,94.47779,0,190736.0,192935.4167,1.153121,1.153121,理想几何仿真 · 不代表实机精度\r\nB23,方座斜孔列,固定时间加密,24.2,24.178571,678,28,56,37648,36191,96.12994,0,190736.0,193231.25,1.308222,1.308222,理想几何仿真 · 不代表实机精度\r\nB23,方座斜孔列,20 fps 延长扫描,20,20.0,678,33.85,67.7,37648,36191,96.12994,0,190736.0,193231.25,1.308222,1.308222,理想几何仿真 · 不代表实机精度\r\nB24,六孔法兰,原时长,20,20.0,217,10.8,21.6,38902,24473,62.90936,0,166899.5,168382.5625,0.888596,0.888596,理想几何仿真 · 不代表实机精度\r\nB24,六孔法兰,推荐,20,20.0,561,28,56,38902,37246,95.74315,0,166899.5,168716.3333,1.088579,1.088579,理想几何仿真 · 不代表实机精度\r\nB24,六孔法兰,固定帧数提速,24.2,24.2,561,23.140496,46.280992,38902,37246,95.74315,0,166899.5,168716.3333,1.088579,1.088579,理想几何仿真 · 不代表实机精度\r\nB24,六孔法兰,固定时间加密,24.2,24.178571,678,28,56,38902,38063,97.8433,0,166899.5,168794.5417,1.135439,1.135439,理想几何仿真 · 不代表实机精度\r\nB24,六孔法兰,20 fps 延长扫描,20,20.0,678,33.85,67.7,38902,38063,97.8433,0,166899.5,168794.5417,1.135439,1.135439,理想几何仿真 · 不代表实机精度\r\nB25,四区试块,原时长,20,20.0,217,10.8,21.6,40256,22530,55.96681,0,577856.5,578463.9214,0.105116,0.105116,理想几何仿真 · 不代表实机精度\r\nB25,四区试块,推荐,20,20.0,561,28,56,40256,37189,92.38126,0,577856.5,578204.4348,0.060211,0.060211,理想几何仿真 · 不代表实机精度\r\nB25,四区试块,固定帧数提速,24.2,24.2,561,23.140496,46.280992,40256,37189,92.38126,0,577856.5,578204.4348,0.060211,0.060211,理想几何仿真 · 不代表实机精度\r\nB25,四区试块,固定时间加密,24.2,24.178571,678,28,56,40256,38497,95.63047,0,577856.5,578237.4302,0.065921,0.065921,理想几何仿真 · 不代表实机精度\r\nB25,四区试块,20 fps 延长扫描,20,20.0,678,33.85,67.7,40256,38497,95.63047,0,577856.5,578237.4302,0.065921,0.065921,理想几何仿真 · 不代表实机精度\r\nB26,山脊双谷,原时长,20,20.0,217,10.8,21.6,38976,22494,57.71244,0,538058.9897,536857.8147,-0.223242,0.223242,理想几何仿真 · 不代表实机精度\r\nB26,山脊双谷,推荐,20,20.0,561,28,56,38976,35682,91.54865,0,538058.9897,538812.5643,0.140054,0.140054,理想几何仿真 · 不代表实机精度\r\nB26,山脊双谷,固定帧数提速,24.2,24.2,561,23.140496,46.280992,38976,35682,91.54865,0,538058.9897,538812.5643,0.140054,0.140054,理想几何仿真 · 不代表实机精度\r\nB26,山脊双谷,固定时间加密,24.2,24.178571,678,28,56,38976,37329,95.77432,0,538058.9897,538783.3865,0.134631,0.134631,理想几何仿真 · 不代表实机精度\r\nB26,山脊双谷,20 fps 延长扫描,20,20.0,678,33.85,67.7,38976,37329,95.77432,0,538058.9897,538783.3865,0.134631,0.134631,理想几何仿真 · 不代表实机精度\r\nB27,斜槽双柱,原时长,20,20.0,217,10.8,21.6,44136,24762,56.10386,0,588858.0079,588497.9722,-0.061141,0.061141,理想几何仿真 · 不代表实机精度\r\nB27,斜槽双柱,推荐,20,20.0,561,28,56,44136,40933,92.74289,0,588858.0079,589763.7464,0.153813,0.153813,理想几何仿真 · 不代表实机精度\r\nB27,斜槽双柱,固定帧数提速,24.2,24.2,561,23.140496,46.280992,44136,40933,92.74289,0,588858.0079,589763.7464,0.153813,0.153813,理想几何仿真 · 不代表实机精度\r\nB27,斜槽双柱,固定时间加密,24.2,24.178571,678,28,56,44136,42362,95.98061,0,588858.0079,589837.2354,0.166293,0.166293,理想几何仿真 · 不代表实机精度\r\nB27,斜槽双柱,20 fps 延长扫描,20,20.0,678,33.85,67.7,44136,42362,95.98061,0,588858.0079,589837.2354,0.166293,0.166293,理想几何仿真 · 不代表实机精度\r\nB28,非对称翼台,原时长,20,20.0,217,10.8,21.6,38688,19877,51.37769,0,569355.2757,572835.3704,0.611234,0.611234,理想几何仿真 · 不代表实机精度\r\nB28,非对称翼台,推荐,20,20.0,561,28,56,38688,34506,89.19045,0,569355.2757,572606.4233,0.571023,0.571023,理想几何仿真 · 不代表实机精度\r\nB28,非对称翼台,固定帧数提速,24.2,24.2,561,23.140496,46.280992,38688,34506,89.19045,0,569355.2757,572606.4233,0.571023,0.571023,理想几何仿真 · 不代表实机精度\r\nB28,非对称翼台,固定时间加密,24.2,24.178571,678,28,56,38688,36541,94.45048,0,569355.2757,572392.4133,0.533435,0.533435,理想几何仿真 · 不代表实机精度\r\nB28,非对称翼台,20 fps 延长扫描,20,20.0,678,33.85,67.7,38688,36541,94.45048,0,569355.2757,572392.4133,0.533435,0.533435,理想几何仿真 · 不代表实机精度\r\nB29,双坡环岛,原时长,20,20.0,217,10.8,21.6,42272,22663,53.61232,0,591508,595317.374,0.644011,0.644011,理想几何仿真 · 不代表实机精度\r\nB29,双坡环岛,推荐,20,20.0,561,28,56,42272,38559,91.21641,0,591508,595611.6047,0.693753,0.693753,理想几何仿真 · 不代表实机精度\r\nB29,双坡环岛,固定帧数提速,24.2,24.2,561,23.140496,46.280992,42272,38559,91.21641,0,591508,595611.6047,0.693753,0.693753,理想几何仿真 · 不代表实机精度\r\nB29,双坡环岛,固定时间加密,24.2,24.178571,678,28,56,42272,39848,94.26571,0,591508,596217.7211,0.796223,0.796223,理想几何仿真 · 不代表实机精度\r\nB29,双坡环岛,20 fps 延长扫描,20,20.0,678,33.85,67.7,42272,39848,94.26571,0,591508,596217.7211,0.796223,0.796223,理想几何仿真 · 不代表实机精度\r\nB30,边界组合,原时长,20,20.0,217,10.8,21.6,44508,22485,50.51901,0,689336.8987,687089.6621,-0.326,0.326,理想几何仿真 · 不代表实机精度\r\nB30,边界组合,推荐,20,20.0,561,28,56,44508,39694,89.18397,0,689336.8987,690114.2365,0.112766,0.112766,理想几何仿真 · 不代表实机精度\r\nB30,边界组合,固定帧数提速,24.2,24.2,561,23.140496,46.280992,44508,39694,89.18397,0,689336.8987,690114.2365,0.112766,0.112766,理想几何仿真 · 不代表实机精度\r\nB30,边界组合,固定时间加密,24.2,24.178571,678,28,56,44508,41479,93.19448,0,689336.8987,689742.5272,0.058843,0.058843,理想几何仿真 · 不代表实机精度\r\nB30,边界组合,20 fps 延长扫描,20,20.0,678,33.85,67.7,44508,41479,93.19448,0,689336.8987,689742.5272,0.058843,0.058843,理想几何仿真 · 不代表实机精度\r\nC,曲面体,原时长,20,20.0,217,10.8,21.6,32000,18668,58.3375,0,504000.0,510429.8642,1.275767,1.275767,理想几何仿真 · 不代表实机精度\r\nC,曲面体,推荐,20,20.0,561,28,56,32000,29536,92.3,0,504000.0,504664.8939,0.131923,0.131923,理想几何仿真 · 不代表实机精度\r\nC,曲面体,固定帧数提速,24.2,24.2,561,23.140496,46.280992,32000,29536,92.3,0,504000.0,504664.8939,0.131923,0.131923,理想几何仿真 · 不代表实机精度\r\nC,曲面体,固定时间加密,24.2,24.178571,678,28,56,32000,30709,95.96563,0,504000.0,504744.896,0.147797,0.147797,理想几何仿真 · 不代表实机精度\r\nC,曲面体,20 fps 延长扫描,20,20.0,678,33.85,67.7,32000,30709,95.96563,0,504000.0,504744.896,0.147797,0.147797,理想几何仿真 · 不代表实机精度\r\n"
+const traceCache75=new Map()
+function compare75(){
+ pause()
+ const k=station===2?3:station,model=specimen(),t=capture75
+ const key=[model.id,k,enhanced,sideSecs,tiltKey()].join('/')
+ const presets=[
+   ['推荐',timing75(20)],['定帧提速',timing75(24.2)],['定时加密',timing75(24.2,'time',28)],
+   ['低速加密',timing75(20,'time',33.85)],['原时长',timing75(20,'time',10.8)]
+ ]
+ const same=v=>v.n===t.n&&v.target===t.target&&Math.abs(v.duration-t.duration)<1e-6
+ if(!presets.some(([,v])=>same(v)))presets.unshift(['自定义',t])
+ const ids=[...new Set([t.n,...presets.map(([,v])=>v.n)])]
+ const pop=document.createElement('dialog')
+ pop.id='compare75';pop.setAttribute('aria-labelledby','compareTitle75')
+ const metric=k===3?'直段均距':'截距步长'
+ const tilts=k===3&&!enhanced?'原随轨':k===0?'两机可见点取并集':'内倾 X '+angleText(tiltRadians(0))+' / Y '+angleText(tiltRadians(1))
+ pop.innerHTML='<div class="cpTop75"><div><small>'+model.id+' · '+planText[k]+' · '+tilts+'</small><h2 id="compareTitle75">帧率与采样覆盖</h2></div><button id="close75" aria-label="关闭帧率对比">×</button></div>'+
+ '<div class="cpMain75"><div class="cpSum75"><b>建议先用 20 fps</b>　保持每轴 561 帧，提至 24.2 fps 可让双轴少用 9.72 秒。想采得更密，选「定时加密」或「低速加密」。</div>'+
+ '<div class="cpTable75"><table><thead><tr><th>采集方案</th><th>目标 fps</th><th>触发 fps</th><th>帧 / 轴</th><th>双轴净时</th><th>'+metric+'</th><th>直接命中</th><th>体积偏差</th><th>设置</th></tr></thead><tbody>'+
+ presets.map(([name,v],i)=>'<tr class="'+(same(v)?'cpOn75':'')+'"><td data-target="目标 '+v.target+' fps">'+name+'</td><td>'+v.target+'</td><td>'+f75(v.hz,3)+'</td><td>'+v.n+'</td><td>'+f75(2*v.duration)+' s</td><td data-interval="'+metric+'">'+metrics75(v,k).mean.toFixed(3)+' mm</td><td class="hit75n'+v.n+'">···</td><td class="bias75n'+v.n+'">···</td><td>'+(same(v)?'<b>当前</b>':'<button data-index="'+i+'">采用</button>')+'</td></tr>').join('')+
+ '</tbody></table></div><div class="cpLabel75"><b>顶面直接采样 · X 与 Y 合并</b><span><i></i>命中　<i></i>未命中</span></div>'+
+ '<div class="cpMaps75">'+ids.slice().sort((a,b)=>a-b).map(n=>'<figure><canvas width="260" height="260" id="map75n'+n+'"></canvas><figcaption>'+n+' 帧 / 轴　<b id="mapVal75n'+n+'">计算中</b></figcaption></figure>').join('')+'</div>'+
+ '<p id="cpState75" role="status">正在按帧追踪激光与相机视线…</p>'+
+ '<details><summary>如何理解命中率和体积偏差</summary><p>同一样件和姿态曲线下，帧数相同就复用同一组几何采样。每帧发射 1,441 条射线，检查相机视场、视线遮挡和 5° 最小夹角。统计 ±65 mm 内的 0.5 mm 方格。直接命中率是参考顶面格中采到非竖壁工件点的比例，漏格可能源于轨迹间隙或遮挡，单看此图无法区分。竖壁请看「盲区分析」。</p>'+
+ '<p>每格取最高有效点，保留实采台面零高度。无点格只用 2 mm 内最近的原始格补一次，等距取均值，仍缺样按零计。高度和乘 0.25 mm² 得估算体积，偏差以同网格中心的垂直射线积分为参考。仅适用于无倒扣的高度场，边缘、孔和网格对齐均会影响结果。未模拟运动模糊、散斑、标定误差、丢帧和机架遮挡，不能作为实机精度。</p></details>'+
+ '<div class="cpBatch75"><div><b>B01–B30 · 默认直弧补偿</b><p>28 s / 轴时，提高到 24.2 fps 目标后，平均命中率从 91.37% 升至 95.27%。30 件中 13 件体积绝对偏差下降，平均绝对偏差从 0.358% 变为 0.371%。此批次固定默认内倾及弧段分配。</p></div><button id="batch75">33 件明细 CSV ↓</button></div></div>'
+ document.body.appendChild(pop)
+ let worker=null
+ pop.addEventListener('keydown',e=>e.stopPropagation())
+ pop.onclose=()=>{worker?.terminate();pop.remove()}
+ pop.querySelector('#close75').onclick=()=>pop.close()
+ pop.querySelector('#batch75').onclick=()=>save(new Blob(['\ufeff',report75],{type:'text/csv;charset=utf-8'}),'stu光电体积测量_7.5_帧率对比_33件.csv')
+ for(const b of pop.querySelectorAll('button[data-index]'))b.onclick=()=>{
+   const v=presets[+b.dataset.index][1]
+   pop.close()
+   if(!isLab())go(0)
+   $('#target75').value=v.target;$('#policy75').value=v.mode;$('#legSec75').value=v.seconds
+   updateClock75();clockDock75()
+ }
+ pop.showModal()
+ const status=pop.querySelector('#cpState75')
+ function render(n,r){
+   const pct=r.coverage.toFixed(2)+'%'
+   for(const cell of pop.querySelectorAll('.hit75n'+n))cell.textContent=pct
+   for(const cell of pop.querySelectorAll('.bias75n'+n)){
+     cell.textContent=(r.bias>0?'+':'')+r.bias.toFixed(3)+'%'
+     cell.title='估算 '+r.vol.toFixed(1)+' mm³，参考 '+r.ideal.toFixed(1)+' mm³，补点后缺样 '+r.empty+' 格'
+   }
+   pop.querySelector('#mapVal75n'+n).textContent=pct
+   const canvas=pop.querySelector('#map75n'+n),g=canvas.getContext('2d'),img=g.createImageData(260,260)
+   const colors=[[242,246,248,255],[15,133,126,255],[242,140,91,255]]
+   for(let i=0;i<r.map.length;i++)img.data.set(colors[r.map[i]],4*((259-Math.floor(i/260))*260+i%260))
+   g.putImageData(img,0,0)
+   canvas.title=r.hits+' / '+r.total+' 格直接命中'
+ }
+ function fail(){
+   worker?.terminate();status.textContent='离线计算未能完成，请在 Edge 或 Chrome 打开单文件重试。仍可下载默认方案批次数据。'
+ }
+ function run(){
+   if(!pop.open)return
+   if(!ids.length){
+     worker?.terminate()
+     status.textContent='几何仿真完成 · 橙色含采样间隙与遮挡。体积偏差为补点估值相对网格参考值的差异，实机精度待测。'
+     return
+   }
+   const n=ids.shift(),tag=key+'/'+n
+   if(traceCache75.has(tag)){render(n,traceCache75.get(tag));run();return}
+   try{
+     worker??=worker75()
+     worker.onerror=fail
+     worker.onmessage=({data})=>{
+       if(!pop.open)return
+       if(!data.result){status.textContent='正在逐帧计算 '+n+' 帧 / 轴　'+Math.round(data.r*100)+'%';return}
+       if(traceCache75.size>80)traceCache75.delete(traceCache75.keys().next().value)
+       traceCache75.set(tag,data.result);render(n,data.result);run()
+     }
+     worker.postMessage({m:{vert:model.m.vert,idx:model.m.idx},poses:poses75(k,n),fixed:k===0})
+   }catch(e){console.error(e);fail()}
+ }
+ run()
+}
+
+const LEGS=['X 轴','Y 轴'],arrows=['右 → 左','后 → 前']
 const planText=['固定双机','随动双头','同屏对比','直轨＋弧轨']
 const navPages=[[0,'扫描工作台','Box'],[6,'B 类样件','Boxes'],[2,'盲区分析','Scan'],[4,'传动设计','Move3D'],[5,'采购清单','ShoppingCart'],[3,'资料下载','Download']]
 const requested=new URL(location.href).searchParams
@@ -5338,10 +5634,10 @@ let station=location.hash==='#trio'?2:location.hash==='#hybrid'||(!location.hash
 let stepAccum=0,cameraOpen=false,camSide=-1,cross=false,camScale=1,dxScope=0,dyScope=0,subPanel=0,rigMonitor=null,displayKey='',lastAxis=-1,previousFrame=0
 const isLab=()=>section===0||section===7
 function scanState(t){
- const frame=Math.max(0,Math.min(END,Math.round(t))),axis=+(frame>=LEG),n=frame%LEG,q=70-n*.25
- return {axis,n,frame,q,leg:axis,f:1-n/560,angle:Math.atan(q/420),x:axis?-70:q,y:axis?q:70,idle:false}
+ const frame=Math.max(0,Math.min(END,Math.round(t))),axis=+(frame>=LEG),n=frame%LEG,q=70-140*n/(LEG-1)
+ return {axis,n,frame,q,leg:axis,f:1-n/(LEG-1),angle:Math.atan(q/420),x:axis?-70:q,y:axis?q:70,idle:false}
 }
-function state(){return scanState(phase)}
+function state(){return scanState(Math.floor(phase+1e-9))}
 function refresh(){
  if(!isLab())return
  const isRig=station===3
@@ -5368,8 +5664,10 @@ function refresh(){
  $('#previewChart').hidden=!cameraOpen
  $('#lab').classList.toggle('withCamera',cameraOpen)
  $('#rawChoice').innerHTML=(isRig||station===2)?'<b>直弧测头</b><div class="axisSwitch">'+['俯仰补偿','原随轨'].map((t,i)=>btn(t,'driveChoice('+(!i)+')','',enhanced===!i?'sel':'')).join('')+'</div>':station===0?'<b>固定双机</b><p>两台相机在每次触发时同时成像。进入相机视角后可切换左前、右后机位。</p>':'<b>随动双头</b><p>两支测头各配一台相机。X、Y 按顺序在同一件样品上扫描。</p>'
- $('#railSetup').innerHTML=(isRig||station===2)&&enhanced?'<div class="row75"><label for="duration">每侧弧段用时</label><b id="sideVal">'+sideSecs.toFixed(1)+' s</b></div><input id="duration" type="range" min="2" max="7" step=".5" value="'+sideSecs+'" oninput="setDuration(+this.value)"><small id="durationInfo"></small>':''
- $('#layerMore').innerHTML=station===1?btn(shell?'隐藏测头侧壳':'显示测头侧壳','flipCase()'):''
+ $('#railSetup').innerHTML=clockPanel75()
+ clockRead75()
+ 
+$('#layerMore').innerHTML=station===1?btn(shell?'隐藏测头侧壳':'显示测头侧壳','flipCase()'):''
  const label=(!isRig&&!cameraOpen)?optForPart()||driveNames[chosen]||info[selected]:null
  $('#info75').hidden=!label
  $('#info75').innerHTML=label?'<b>'+label[0]+'</b>　'+label[1]:''
@@ -5388,7 +5686,7 @@ function go(i){
    $('#page').replaceChildren();hyPlan=program()
    refresh()
  }else{
-   if(i===2){hyPlan=station===3||station===2?program():station===1?7:0;hyView=2;hyLeg=state().axis;hyF=state().n/560}
+   if(i===2){hyPlan=station===3||station===2?program():station===1?7:0;hyView=2;hyLeg=state().axis;hyF=state().n/(LEG-1)}
    ;[null,coverage,optics,docs,drive,purchase,listB][i]();extendPage(i)
  }
  window.scrollTo(0,0)
@@ -5441,7 +5739,7 @@ function driveChoice(v){
  pause();enhanced=v;trioSample=null;trioPhase='';trioVersion=-1;hyPlan=program();invalidateRig();refresh()
 }
 function setDuration(t){
- pause();sideSecs=t;trioPhase='';$('#sideVal').textContent=t.toFixed(1)+' s';dirty=true;displayKey=''
+ pause();sideSecs=t;trioPhase='';clockRead75();dirty=true;displayKey=''
 }
 function panelMode(k){
  subPanel=k
@@ -5460,7 +5758,7 @@ function lookAt75(i){
  else setView(i)
  history.replaceState(null,'',station===3?'#hybrid':station===2?'#trio':'#model')
 }
-function extraView(i){if(i!==''){if(station!==3&&+i===9)seek(560);lookAt75(+i)}}
+function extraView(i){if(i!==''){if(station!==3&&+i===9)seek(LEG-1);lookAt75(+i)}}
 function openCamera(v){
  cameraOpen=v;subPanel=0
  resetCrop();refresh();history.replaceState(null,'','#camera')
@@ -5488,7 +5786,7 @@ function scaleImage(d){
  if(camScale===1)resetCrop();else {dxScope=dyScope=0;applyCrop()}
 }
 function pause(){
- playing=false;$('#play').innerHTML=icon('Play')+(phase>=END?'重播':'播放')
+ phase=Math.floor(phase+1e-9);playing=false;$('#play').innerHTML=icon('Play')+(phase>=END?'重播':'播放')
  $('#running').textContent=phase>=END?'已完成':'已暂停';$('#running').classList.remove('busy')
  dirty=true;displayKey=''
 }
@@ -5511,7 +5809,7 @@ function syncNow(s){
  $('#nextFrame').disabled=$('#end').disabled=s.frame===END
  all('#legs button').forEach((b,i)=>b.classList.toggle('sel',s.axis===i))
  $('#currentLeg').textContent=LEGS[s.axis]+' · '+arrows[s.axis]
- $('#frameStatus').textContent='轴内 '+(s.n+1)+' / 561'
+ $('#frameStatus').textContent=(s.n+1)+' / '+LEG+' · '+(s.n/capture75.hz).toFixed(3)+' s'
 }
 function capturePose(k,s){return aimAt(s.axis,k===3?program():k===1?7:0,s.f)}
 function invalidateRig(){
@@ -5583,7 +5881,7 @@ function film(model,s,p){
  $('#chartUnit').textContent=(station===2?'直弧 · ':'')+(s.axis?'X':'Y')+' / Z　mm'
  const title=count.lit?(count.good===count.lit?'光条完整':count.good?'光条部分有效':'无有效工件点'):'仅照到台面'
  $('#qualityRow').innerHTML='<span class="'+(count.lit&&count.good<count.lit?'warning':'')+'">'+(station===2?'直弧 · ':'')+title+'</span>'+(cameraOpen?'<small>2448 × 2048　·　8 mm</small>':'<small>几何仿真</small>')
- if($('#durationInfo'))$('#durationInfo').textContent='顶部 2.8 s　·　每轴 '+(2*sideSecs+2.8).toFixed(1)+' s'
+ 
  $('#poseRead').innerHTML=kv('当前测头',LEGS[s.axis])+kv('滑车转角',deg(p.guide??p.angle))+kv('测头倾角',deg(p.angle))+(station!==0?kv('相机相对竖直',deg(p.phi))+kv('光口中心距','42 mm'):'')+
  ((station===3||station===2)?kv('直弧滑车位置',((aimFraction(program(),s.f)*2-1)*aimMotion.S).toFixed(2)+' mm')+kv('俯仰补偿',deg(p.angle-(p.guide??p.angle))):kv('电机脉冲估算',Math.round((Math.atan(1/6)-s.angle)*(842+42*s.axis)*3200/(16*Math.PI)).toLocaleString('zh-CN')))
 }
@@ -5600,18 +5898,18 @@ function saveImage(){
  const label=[model.id,planText[station],station===0||station===2?(camSide===1?'右后':'左前'):'随动','XY'[s.axis],String(s.frame+1).padStart(4,'0')].join('_')
  out.toBlob(blob=>save(blob,label+'.png'))
 }
+document.addEventListener('visibilitychange',()=>{previousFrame=0})
 function paint(t){
  requestAnimationFrame(paint)
- if(!isLab())return
+ if(!isLab()||document.hidden)return
  if(playing){
-   const dt=previousFrame?Math.min(100,t-previousFrame):0;previousFrame=t
-   const seconds=(station===3||station===2)&&enhanced?sideSecs*2+2.8:6.8
+   const dt=previousFrame?Math.max(0,t-previousFrame):0;previousFrame=t
+   const triggerHz=capture75.hz
    const h=phase;
-   if(rate<0){stepAccum+=dt;if(stepAccum>=-1000/rate){phase=Math.min(END,Math.round(phase)+1);stepAccum=Math.min(stepAccum+1000/rate,-500/rate)}}else phase=Math.min(END,phase+dt/1000*560/seconds*rate)
-   if(h<560&&phase>=560)phase=560
-   else if(h===560&&phase>=561)phase=561
+   if(rate<0){stepAccum+=dt;if(stepAccum>=-1000/rate){phase=Math.min(END,Math.round(phase)+1);stepAccum=Math.min(stepAccum+1000/rate,-500/rate)}}else phase=Math.min(END,phase+dt/1000*triggerHz*rate)
+
    if(phase===END)pause()
-   if(Math.round(phase)!==Math.round(h))dirty=true
+   if(Math.floor(phase+1e-9)!==Math.floor(h+1e-9))dirty=true
  }
  if(!dirty)return
  dirty=false
@@ -5621,7 +5919,7 @@ function paint(t){
    if(station===3)drawRig(model,s,p)
    else drawArc(s)
  }
- let key=[model.id,s.frame,station,enhanced,sideSecs,camSide,tiltKey(),cameraOpen,playing].join('/')
+ let key=[model.id,LEG,s.frame,station,enhanced,sideSecs,camSide,tiltKey(),cameraOpen,playing].join('/')
  if(displayKey!==key){film(model,s,p);displayKey=key}
 }
 function initLab(){
@@ -5645,7 +5943,7 @@ function initLab(){
  document.addEventListener('keydown',e=>{
    if(!isLab()||e.ctrlKey||e.metaKey||e.altKey)return
    if(e.key==='Escape'){$('#viewer').classList.remove('maxed');return}
-   if(e.target.matches('input:not([type=range]),select,textarea,[contenteditable=true]'))return
+   if(e.target.matches('input:not([type=range]),#duration,select,textarea,[contenteditable=true]'))return
    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();nudge((e.shiftKey?10:1)*(e.key==='ArrowLeft'?-1:1))}
    if(e.code==='Space'&&!e.repeat){e.preventDefault();play()}
  })
